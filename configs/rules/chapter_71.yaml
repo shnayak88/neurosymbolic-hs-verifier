@@ -1,0 +1,142 @@
+hierarchy:
+  - code: "71"
+    children:
+      - code: "7101"
+        children:
+          - code: "710122"
+            children:
+              - code: "71012230"
+                children:
+                  - code: "7101223000"
+      - code: "7103"
+        children:
+          - code: "710399"
+            children:
+              - code: "71039910"
+                children:
+                  - code: "7103991000"
+      - code: "7104"
+        children:
+          - code: "710499"
+            children:
+              - code: "71049910"
+                children:
+                  - code: "7104991000"
+      - code: "7113"
+        children:
+          - code: "711311"
+            children:
+              - code: "71131110"
+                children:
+                  - code: "7113111000"
+              - code: "71131120"
+                children:
+                  - code: "7113112000"
+              - code: "71131150"
+                children:
+                  - code: "7113115000"
+          - code: "711319"
+            children:
+              - code: "71131950"
+                children:
+                  - code: "7113195025"
+                  - code: "7113195090"
+      - code: "7116"
+        children:
+          - code: "711610"
+            children:
+              - code: "71161010"
+                children:
+                  - code: "7116101000"
+              - code: "71161025"
+                children:
+                  - code: "7116102500"
+          - code: "711620"
+            children:
+              - code: "71162005"
+                children:
+                  - code: "7116200500"
+              - code: "71162015"
+                children:
+                  - code: "7116201500"
+              - code: "71162040"
+                children:
+                  - code: "7116204000"
+      - code: "7117"
+        children:
+          - code: "711719"
+            children:
+              - code: "71171920"
+                children:
+                  - code: "7117192000"
+              - code: "71171930"
+                children:
+                  - code: "7117193000"
+              - code: "71171990"
+                children:
+                  - code: "7117199000"
+          - code: "711790"
+            children:
+              - code: "71179020"
+                children:
+                  - code: "7117902000"
+              - code: "71179075"
+                children:
+                  - code: "7117907500"
+              - code: "71179090"
+                children:
+                  - code: "7117909000"
+rules:
+  - id: chapter_71_material_required
+    code_prefix: "71"
+    kind: required
+    field: material
+    present: true
+  - id: precious_jewelry_metal_required
+    code_prefix: "7113"
+    kind: required
+    field: metals_type
+    present: true
+  - id: pearl_or_stone_jewelry_context_required
+    code_prefix: "7116"
+    kind: required
+    any_present: [metals_type, fine_or_fashion]
+  - id: imitation_jewelry_context_required
+    code_prefix: "7117"
+    kind: required
+    any_present: [metals_type, fine_or_fashion]
+  - id: imitation_base_metal_required
+    code_prefix: "711719"
+    kind: required
+    field: metals_type
+    present: true
+  - id: pearl_articles_origin_required
+    code_prefix: "711610"
+    kind: required
+    field: pearl_type
+    present: true
+  - id: imitation_ambiguous_pearl_origin
+    code_prefix: "711719"
+    kind: abstain_if
+    field: material
+    equals: pearl
+  - id: imitation_excludes_natural_pearl
+    code_prefix: "711719"
+    kind: exclusion
+    field: material
+    equals: natural pearl
+  - id: imitation_excludes_cultured_pearl
+    code_prefix: "711719"
+    kind: exclusion
+    field: material
+    equals: cultured pearl
+  - id: pearl_articles_exclude_imitation_pearl
+    code_prefix: "711610"
+    kind: exclusion
+    field: material
+    equals: imitation pearl
+  - id: pearl_articles_exclude_simulated_pearl
+    code_prefix: "711610"
+    kind: exclusion
+    field: material
+    equals: simulated pearl

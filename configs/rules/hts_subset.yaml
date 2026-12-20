@@ -1,0 +1,26 @@
+hierarchy:
+  - code: "61"
+    children:
+      - code: "6109"
+        children:
+          - code: "610910"
+            children:
+              - code: "61091000"
+                children:
+                  - code: "6109100010"
+rules:
+  - id: chapter_61_excludes_footwear
+    code_prefix: "61"
+    kind: exclusion
+    field: product_type
+    equals: footwear
+  - id: chapter_61_requires_cotton
+    code_prefix: "61"
+    kind: required
+    field: material
+    equals: cotton
+  - id: chapter_61_cotton_threshold
+    code_prefix: "61"
+    kind: required
+    field: material_percentage
+    gte: 50
