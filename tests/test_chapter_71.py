@@ -1,9 +1,10 @@
 from pathlib import Path
 
 import pytest
+import yaml
 
 from hs_verifier.extractor import Extractor, normalize_hscodecomp_attributes
-from hs_verifier.schemas import ExtractedAttributes
+from hs_verifier.schemas import CitedField, ExtractedAttributes
 from hs_verifier.verifier import Verifier
 
 RULES_PATH = Path(__file__).resolve().parents[1] / "configs/rules/chapter_71.yaml"
@@ -94,6 +95,45 @@ def test_normalization_treats_unknown_values_as_missing():
     })
 
     assert attributes == ExtractedAttributes()
+
+
+def test_cited_pearl_abstains_without_inference_from_title():
+    title = "Natural freshwater pearl, 100% pearl"
+    attributes = normalize_hscodecomp_attributes({"Material": "Pearl", "title": title})
+    assert attributes.material == CitedField(value="pearl", citation="Material: Pearl")
+    assert attributes.pearl_type is None
+    assert attributes.material_percentage is None
+
+    decision = Verifier(RULES_PATH).verify("7116102500", attributes)
+
+    assert decision.status == "abstain_missing_facts"
+    assert any(step.rule_id == "pearl_articles_origin_required" and step.outcome == "missing"
+               for step in decision.trace)
+
+
+def test_711311_conflict_and_missing_are_corecorded_with_test_rule(tmp_path):
+    rules = yaml.safe_load(RULES_PATH.read_text(encoding="utf-8"))
+    rules["rules"].append({
+        "id": "test_excludes_fashion",
+        "code_prefix": "711311",
+        "kind": "exclusion",
+        "field": "fine_or_fashion",
+        "equals": "fashion",
+    })
+    path = tmp_path / "rules.yaml"
+    path.write_text(yaml.safe_dump(rules), encoding="utf-8")
+    attributes = ExtractedAttributes(
+        fine_or_fashion=CitedField(value="fashion", citation="Fine or Fashion: Fashion"),
+        metals_type=CitedField(value="silver", citation="Metals Type: Silver"),
+    )
+
+    decision = Verifier(path).verify("7113115000", attributes)
+
+    assert decision.status == "abstain_missing_facts"
+    assert any(step.rule_id == "chapter_71_material_required" and step.outcome == "missing"
+               for step in decision.trace)
+    assert any(step.rule_id == "test_excludes_fashion" and step.outcome == "conflict"
+               for step in decision.trace)
 
 
 def test_live_opt_in_records_and_replays(tmp_path):

@@ -1,0 +1,4017 @@
+{
+  "source_sha256": "e3a5ff547fddc61e382374ed72fae6dee74b0c4c1128e489844c98ac3ff930fa",
+  "rules_sha256": "ff02a07c6a3ed18ee15509ad510f32855ebfa675bd56a17775a5252138a89ec4",
+  "total": 81,
+  "rates_denominator": "all Chapter 71 rows, including errors",
+  "counts": {
+    "verified": 58,
+    "rule_conflict": 0,
+    "abstain_missing_facts": 23,
+    "schema_normalizer_error": 0
+  },
+  "rates": {
+    "verified": 0.7160493827160493,
+    "rule_conflict": 0.0,
+    "abstain_missing_facts": 0.2839506172839506,
+    "schema_normalizer_error": 0.0
+  },
+  "review_flags_note": "Potential policy/normalizer gaps for human review, not adjudicated mismatches or accuracy labels; verified only means configured checks passed.",
+  "review_flag_counts": {
+    "710122_pearl_origin_not_checked": 1,
+    "7113_missing_or_non_fine_category_not_checked": 4,
+    "711610_material_percentage_not_checked": 3,
+    "711620_fine_fashion_not_distinguished": 18,
+    "stone_type_not_checked_for_code": 4
+  },
+  "results": [
+    {
+      "source_line": 1,
+      "task_id": 0,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "copper",
+          "citation": "Metals Type: Copper"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='copper'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 2,
+      "task_id": 1,
+      "code": "7116102500",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "pendants",
+          "citation": "Item Type: PENDANTS"
+        },
+        "material": {
+          "value": "pearl",
+          "citation": "Material: Pearl"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "copper",
+          "citation": "Metals Type: Copper"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='pearl'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "pearl_articles_origin_required",
+          "outcome": "missing",
+          "detail": "pearl_type is unknown"
+        },
+        {
+          "rule_id": "pearl_articles_exclude_imitation_pearl",
+          "outcome": "pass",
+          "detail": "material='pearl'"
+        },
+        {
+          "rule_id": "pearl_articles_exclude_simulated_pearl",
+          "outcome": "pass",
+          "detail": "material='pearl'"
+        }
+      ],
+      "review_flags": [
+        "711610_material_percentage_not_checked"
+      ]
+    },
+    {
+      "source_line": 3,
+      "task_id": 2,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "pendants",
+          "citation": "Item Type: PENDANTS"
+        },
+        "material": {
+          "value": "brass and zircon,cubic zirconia",
+          "citation": "Material: Brass and Zircon,cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='brass and zircon,cubic zirconia'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 4,
+      "task_id": 3,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "brooches",
+          "citation": "Item Type: Brooches"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 5,
+      "task_id": 4,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "rings",
+          "citation": "Item Type: Rings"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 6,
+      "task_id": 5,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "rings",
+          "citation": "Item Type: Rings"
+        },
+        "material": {
+          "value": "cubic zirconia",
+          "citation": "Material: cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "brass",
+          "citation": "Metals Type: Brass"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='cubic zirconia'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 7,
+      "task_id": 6,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry sets",
+          "citation": "Item Type: jewelry sets"
+        },
+        "material": {
+          "value": "316l stainless steel,metal",
+          "citation": "Material: 316L Stainless steel,Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='316l stainless steel,metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='316l stainless steel,metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='316l stainless steel,metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='316l stainless steel,metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 8,
+      "task_id": 7,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry sets",
+          "citation": "Item Type: jewelry sets"
+        },
+        "material": {
+          "value": "alloy , crystal,metal",
+          "citation": "Material: Alloy , Crystal,Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='alloy , crystal,metal'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 9,
+      "task_id": 8,
+      "code": "7103991000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": {
+          "value": "stone",
+          "citation": "Material: Stone"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='stone'"
+        }
+      ],
+      "review_flags": [
+        "stone_type_not_checked_for_code"
+      ]
+    },
+    {
+      "source_line": 10,
+      "task_id": 9,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 11,
+      "task_id": 10,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 12,
+      "task_id": 11,
+      "code": "7117907500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": {
+          "value": "resin",
+          "citation": "Material: Resin"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='resin'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 13,
+      "task_id": 12,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "necklaces",
+          "citation": "Item Type: NECKLACES"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 14,
+      "task_id": 13,
+      "code": "7117192000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "necklaces",
+          "citation": "Item Type: NECKLACES"
+        },
+        "material": {
+          "value": "metal,stainless steel",
+          "citation": "Material: Metal,Stainless Steel"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal,stainless steel'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal,stainless steel'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal,stainless steel'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal,stainless steel'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 15,
+      "task_id": 14,
+      "code": "7117909000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "necklaces",
+          "citation": "Item Type: NECKLACES"
+        },
+        "material": {
+          "value": "wood",
+          "citation": "Material: Wood"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='wood'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 16,
+      "task_id": 15,
+      "code": "7117193000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "necklaces",
+          "citation": "Item Type: NECKLACES"
+        },
+        "material": {
+          "value": "shell",
+          "citation": "Material: Shell"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='shell'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='shell'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='shell'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='shell'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 17,
+      "task_id": 16,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "charms",
+          "citation": "Item Type: CHARMS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 18,
+      "task_id": 17,
+      "code": "7117199000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "earrings",
+          "citation": "Item Type: Earrings"
+        },
+        "material": {
+          "value": "zinc alloy",
+          "citation": "Material: Zinc Alloy"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "missing",
+          "detail": "metals_type is unknown"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='zinc alloy'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 19,
+      "task_id": 18,
+      "code": "7117192000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "Item Type: jewelry findings"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 20,
+      "task_id": 19,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "Item Type: jewelry findings"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 38,
+      "task_id": 37,
+      "code": "7116204000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": {
+          "value": "semi-precious stone",
+          "citation": "Material: Semi-precious stone"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='semi-precious stone'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 39,
+      "task_id": 38,
+      "code": "7113115000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 40,
+      "task_id": 39,
+      "code": "7113115000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 41,
+      "task_id": 40,
+      "code": "7113115000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 42,
+      "task_id": 41,
+      "code": "7113115000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "necklaces",
+          "citation": "Item Type: NECKLACES"
+        },
+        "material": {
+          "value": "100% real 925 sterling silver",
+          "citation": "Material: 100% Real 925 Sterling Silver"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='100% real 925 sterling silver'"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 43,
+      "task_id": 42,
+      "code": "7113111000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "necklaces",
+          "citation": "Item Type: NECKLACES"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": [
+        "7113_missing_or_non_fine_category_not_checked"
+      ]
+    },
+    {
+      "source_line": 44,
+      "task_id": 43,
+      "code": "7113115000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "rings",
+          "citation": "Item Type: Rings"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 54,
+      "task_id": 53,
+      "code": "7117199000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "alloy",
+          "citation": "Material: Alloy"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='alloy'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "missing",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "missing",
+          "detail": "metals_type is unknown"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='alloy'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='alloy'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='alloy'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 55,
+      "task_id": 54,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 56,
+      "task_id": 55,
+      "code": "7117909000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": {
+          "value": "leather",
+          "citation": "Material: Leather"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='leather'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 57,
+      "task_id": 56,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "earrings",
+          "citation": "Item Type: Earrings"
+        },
+        "material": {
+          "value": "cubic zirconia",
+          "citation": "Material: cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "copper",
+          "citation": "Metals Type: Copper"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='cubic zirconia'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 58,
+      "task_id": 57,
+      "code": "7113195090",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "gold,yellow gold",
+          "citation": "Metals Type: Gold,Yellow Gold"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='gold,yellow gold'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 59,
+      "task_id": 58,
+      "code": "7113115000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "Item Type: jewelry findings"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": [
+        "7113_missing_or_non_fine_category_not_checked"
+      ]
+    },
+    {
+      "source_line": 64,
+      "task_id": 63,
+      "code": "7117192000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 65,
+      "task_id": 64,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "crystal",
+          "citation": "Material: Crystal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='crystal'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 66,
+      "task_id": 65,
+      "code": "7117907500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "brooches",
+          "citation": "Item Type: Brooches"
+        },
+        "material": {
+          "value": "plastic",
+          "citation": "Material: Plastic"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "iron alloy",
+          "citation": "Metals Type: Iron Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='plastic'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 67,
+      "task_id": 66,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "brooches",
+          "citation": "Item Type: Brooches"
+        },
+        "material": {
+          "value": "rhinestone,zinc alloy,rhinestone",
+          "citation": "Material: Rhinestone,Zinc Alloy,Rhinestone"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='rhinestone,zinc alloy,rhinestone'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 68,
+      "task_id": 67,
+      "code": "7117907500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "charms",
+          "citation": "Item Type: CHARMS"
+        },
+        "material": {
+          "value": "resin",
+          "citation": "Material: Resin"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='resin'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 69,
+      "task_id": 68,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "charms",
+          "citation": "Item Type: CHARMS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 70,
+      "task_id": 69,
+      "code": "7117907500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "earrings",
+          "citation": "Item Type: Earrings"
+        },
+        "material": {
+          "value": "acrylic",
+          "citation": "Material: Acrylic"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='acrylic'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 71,
+      "task_id": 70,
+      "code": "7103991000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        }
+      ],
+      "review_flags": [
+        "stone_type_not_checked_for_code"
+      ]
+    },
+    {
+      "source_line": 232,
+      "task_id": 231,
+      "code": "7113195090",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "karat gold",
+          "citation": "Metals Type: Karat Gold"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='karat gold'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 233,
+      "task_id": 232,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "rings",
+          "citation": "Item Type: Rings"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 234,
+      "task_id": 233,
+      "code": "7116101000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": {
+          "value": "pearl",
+          "citation": "Material: Pearl"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='pearl'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "pearl_articles_origin_required",
+          "outcome": "missing",
+          "detail": "pearl_type is unknown"
+        },
+        {
+          "rule_id": "pearl_articles_exclude_imitation_pearl",
+          "outcome": "pass",
+          "detail": "material='pearl'"
+        },
+        {
+          "rule_id": "pearl_articles_exclude_simulated_pearl",
+          "outcome": "pass",
+          "detail": "material='pearl'"
+        }
+      ],
+      "review_flags": [
+        "711610_material_percentage_not_checked"
+      ]
+    },
+    {
+      "source_line": 235,
+      "task_id": 234,
+      "code": "7116200500",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "rings",
+          "citation": "Item Type: Rings"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 236,
+      "task_id": 235,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "charms",
+          "citation": "Item Type: CHARMS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 237,
+      "task_id": 236,
+      "code": "7103991000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": {
+          "value": "red rhodonite",
+          "citation": "Material: Red Rhodonite"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='red rhodonite'"
+        }
+      ],
+      "review_flags": [
+        "stone_type_not_checked_for_code"
+      ]
+    },
+    {
+      "source_line": 238,
+      "task_id": 237,
+      "code": "7117192000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "Item Type: jewelry findings"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 239,
+      "task_id": 238,
+      "code": "7113195025",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "customized rings",
+          "citation": "Item Type: Customized Rings"
+        },
+        "material": {
+          "value": "moissanite",
+          "citation": "Material: Moissanite"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "rose gold",
+          "citation": "Metals Type: Rose Gold"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='moissanite'"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='rose gold'"
+        }
+      ],
+      "review_flags": [
+        "7113_missing_or_non_fine_category_not_checked"
+      ]
+    },
+    {
+      "source_line": 240,
+      "task_id": 239,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "Item Type: jewelry findings"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 241,
+      "task_id": 240,
+      "code": "7117193000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "copper",
+          "citation": "Metals Type: Copper"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='copper'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 242,
+      "task_id": 241,
+      "code": "7117192000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "rings",
+          "citation": "Item Type: Rings"
+        },
+        "material": {
+          "value": "crystal",
+          "citation": "Material: Crystal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='crystal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='crystal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='crystal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='crystal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 243,
+      "task_id": 242,
+      "code": "7117907500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "brooches",
+          "citation": "Item Type: Brooches"
+        },
+        "material": {
+          "value": "plastic",
+          "citation": "Material: Plastic"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "aluminium alloy",
+          "citation": "Metals Type: Aluminium Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='plastic'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 244,
+      "task_id": 243,
+      "code": "7113112000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "rings,chain ring",
+          "citation": "Item Type: Rings,chain ring"
+        },
+        "material": {
+          "value": "100% 925 sterling silver",
+          "citation": "Material: 100% 925 sterling silver"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='100% 925 sterling silver'"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 245,
+      "task_id": 244,
+      "code": "7113112000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "necklaces",
+          "citation": "Item Type: NECKLACES"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 246,
+      "task_id": 245,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "gold plated,cubic zirconia",
+          "citation": "Material: Gold plated,cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "copper",
+          "citation": "Metals Type: Copper"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='gold plated,cubic zirconia'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 247,
+      "task_id": 246,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": {
+          "value": "high quality stainless steel,cubic zirconia",
+          "citation": "Material: High quality stainless steel,cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='high quality stainless steel,cubic zirconia'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 248,
+      "task_id": 247,
+      "code": "7113115000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "charms",
+          "citation": "Item Type: CHARMS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": [
+        "7113_missing_or_non_fine_category_not_checked"
+      ]
+    },
+    {
+      "source_line": 249,
+      "task_id": 248,
+      "code": "7117199000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 250,
+      "task_id": 249,
+      "code": "7104991000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "Item Type: jewelry findings"
+        },
+        "material": {
+          "value": "white corundum",
+          "citation": "Material: White corundum"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='white corundum'"
+        }
+      ],
+      "review_flags": [
+        "stone_type_not_checked_for_code"
+      ]
+    },
+    {
+      "source_line": 251,
+      "task_id": 250,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "charms",
+          "citation": "Item Type: CHARMS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "zinc alloy",
+          "citation": "Metals Type: Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='zinc alloy'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 252,
+      "task_id": 251,
+      "code": "7117902000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": {
+          "value": "tagua nut",
+          "citation": "Material: Tagua Nut"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='tagua nut'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 253,
+      "task_id": 252,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "body jewelry",
+          "citation": "Item Type: Body Jewelry"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 254,
+      "task_id": 253,
+      "code": "7116200500",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 255,
+      "task_id": 254,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry sets",
+          "citation": "Item Type: jewelry sets"
+        },
+        "material": {
+          "value": "cubic zirconia",
+          "citation": "Material: cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='cubic zirconia'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 256,
+      "task_id": 255,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "pendants",
+          "citation": "Item Type: PENDANTS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "copper",
+          "citation": "Metals Type: Copper"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='copper'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 257,
+      "task_id": 256,
+      "code": "7117907500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "body jewelry",
+          "citation": "Item Type: Body Jewelry"
+        },
+        "material": {
+          "value": "acrylic",
+          "citation": "Material: Acrylic"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='acrylic'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 258,
+      "task_id": 257,
+      "code": "7117909000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "glass",
+          "citation": "Material: Glass"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='glass'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "missing",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 259,
+      "task_id": 258,
+      "code": "7113115000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 260,
+      "task_id": 259,
+      "code": "7116201500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": {
+          "value": "stone",
+          "citation": "Material: Stone"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='stone'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 261,
+      "task_id": 260,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "customized rings",
+          "citation": "Item Type: Customized Rings"
+        },
+        "material": {
+          "value": "stainless steel,cubic zirconia",
+          "citation": "Material: Stainless Steel,cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "copper",
+          "citation": "Metals Type: Copper"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='stainless steel,cubic zirconia'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 262,
+      "task_id": 261,
+      "code": "7116101000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "Item Type: jewelry findings"
+        },
+        "material": {
+          "value": "natural pearl",
+          "citation": "Material: Natural Pearl"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": {
+          "value": "natural",
+          "citation": "Material: Natural Pearl"
+        }
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='natural pearl'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "missing",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "pearl_articles_origin_required",
+          "outcome": "pass",
+          "detail": "pearl_type='natural'"
+        },
+        {
+          "rule_id": "pearl_articles_exclude_imitation_pearl",
+          "outcome": "pass",
+          "detail": "material='natural pearl'"
+        },
+        {
+          "rule_id": "pearl_articles_exclude_simulated_pearl",
+          "outcome": "pass",
+          "detail": "material='natural pearl'"
+        }
+      ],
+      "review_flags": [
+        "711610_material_percentage_not_checked"
+      ]
+    },
+    {
+      "source_line": 263,
+      "task_id": 262,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "earrings",
+          "citation": "Item Type: Earrings"
+        },
+        "material": {
+          "value": "opal",
+          "citation": "Material: Opal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "copper",
+          "citation": "Metals Type: Copper"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='opal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='copper'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='opal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='opal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='opal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 264,
+      "task_id": 263,
+      "code": "7113115000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 265,
+      "task_id": 264,
+      "code": "7117199000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "belts",
+          "citation": "Item Type: Belts"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "missing",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "missing",
+          "detail": "metals_type is unknown"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 266,
+      "task_id": 265,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "rings",
+          "citation": "Item Type: Rings"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "tungsten",
+          "citation": "Metals Type: Tungsten"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='tungsten'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 267,
+      "task_id": 266,
+      "code": "7116200500",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "missing",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 268,
+      "task_id": 267,
+      "code": "7116200500",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "earrings",
+          "citation": "Item Type: Earrings"
+        },
+        "material": {
+          "value": "cubic zirconia",
+          "citation": "Material: cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='cubic zirconia'"
+        },
+        {
+          "rule_id": "pearl_or_stone_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        }
+      ],
+      "review_flags": [
+        "711620_fine_fashion_not_distinguished"
+      ]
+    },
+    {
+      "source_line": 269,
+      "task_id": 268,
+      "code": "7113112000",
+      "status": "abstain_missing_facts",
+      "normalized_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "silver",
+          "citation": "Metals Type: Silver"
+        },
+        "fine_or_fashion": {
+          "value": "fine",
+          "citation": "Fine or Fashion: Fine"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "missing",
+          "detail": "material is unknown"
+        },
+        {
+          "rule_id": "precious_jewelry_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='silver'"
+        }
+      ],
+      "review_flags": []
+    },
+    {
+      "source_line": 270,
+      "task_id": 269,
+      "code": "7101223000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "Item Type: beads"
+        },
+        "material": {
+          "value": "pearl",
+          "citation": "Material: Pearl"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='pearl'"
+        }
+      ],
+      "review_flags": [
+        "710122_pearl_origin_not_checked"
+      ]
+    },
+    {
+      "source_line": 271,
+      "task_id": 270,
+      "code": "7117199000",
+      "status": "verified",
+      "normalized_attributes": {
+        "product_type": {
+          "value": "bracelets",
+          "citation": "Item Type: BRACELETS"
+        },
+        "material": {
+          "value": "metal",
+          "citation": "Material: Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "stainless steel",
+          "citation": "Metals Type: Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "fashion",
+          "citation": "Fine or Fashion: Fashion"
+        },
+        "pearl_type": null
+      },
+      "trace": [
+        {
+          "rule_id": "hierarchy",
+          "outcome": "pass",
+          "detail": "Valid 10-digit path"
+        },
+        {
+          "rule_id": "chapter_71_material_required",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_jewelry_context_required",
+          "outcome": "pass",
+          "detail": "At least one required: metals_type, fine_or_fashion"
+        },
+        {
+          "rule_id": "imitation_base_metal_required",
+          "outcome": "pass",
+          "detail": "metals_type='stainless steel'"
+        },
+        {
+          "rule_id": "imitation_ambiguous_pearl_origin",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_natural_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        },
+        {
+          "rule_id": "imitation_excludes_cultured_pearl",
+          "outcome": "pass",
+          "detail": "material='metal'"
+        }
+      ],
+      "review_flags": []
+    }
+  ]
+}

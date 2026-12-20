@@ -44,6 +44,9 @@ provider accepts a `dict[str, str]` request and returns `ExtractedAttributes`.
 Include the model, prompt version, and other relevant settings in the request so
 they are part of the cache key. No live LLM integration is included.
 The default cache is `data/cache/`; `record` remains an alias for `live`.
+Cache filenames are the SHA-256 hex digest of the UTF-8 request serialized with
+`json.dumps(request, sort_keys=True, ensure_ascii=False, separators=(",", ":"))`,
+followed by `.json`.
 
 For Chapter 71, pass an HSCodeComp row's `product_attributes` dictionary to
 `normalize_hscodecomp_attributes` and use `Verifier("configs/rules/chapter_71.yaml")`.
@@ -55,6 +58,25 @@ natural, cultured, or imitation, so the 711610 pearl example abstains until its
 origin is supplied. Attribute normalization does not infer that origin from the
 product title or other unstructured text.
 
+Run the deterministic baseline and export the fixed 18-row review slice with:
+
+```sh
+.venv/bin/python -m scripts.ch71_baseline
+```
+
+This reads the local `data/raw/hscodecomp.jsonl` and writes
+`artifacts/ch71_baseline.json` and `artifacts/ch71_calibration_18.json`.
+The source and rule hashes identify the inputs, and status rates use all Chapter
+71 rows, including schema/normalizer errors, as their denominator. Each result
+includes its trace and potential review flags; flags are not human-adjudicated
+mismatches, and the slice is not a representative sample. Selection uses fixed
+dataset task IDs and fails if a selected row or its expected code prefix changes.
+The calibration export includes the original product rows for later extraction.
+The baseline does not invoke an extractor provider or change rules. For 711311
+the current rules cannot produce a rule conflict, and 711610 does not check
+material percentage; those policy gaps require separate calibration. Traces
+record rule outcomes and values, while citations are in normalized attributes.
+
 Download `ATH-MaaS/HSCodeComp` and inspect a chapter summary with:
 
 ```sh
@@ -63,5 +85,4 @@ Download `ATH-MaaS/HSCodeComp` and inspect a chapter summary with:
 
 The script writes all splits to `data/raw/hscodecomp.jsonl`, normalizes HS codes,
 and parses product attributes. Malformed attribute JSON is retained as a string
-and reported. Downloaded data is ignored by Git; no benchmark results are
-included in this scaffold.
+and reported. Downloaded raw data is ignored by Git.

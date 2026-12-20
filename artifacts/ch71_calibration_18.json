@@ -1,0 +1,1587 @@
+{
+  "source_sha256": "e3a5ff547fddc61e382374ed72fae6dee74b0c4c1128e489844c98ac3ff930fa",
+  "rules_sha256": "ff02a07c6a3ed18ee15509ad510f32855ebfa675bd56a17775a5252138a89ec4",
+  "selection_note": "Purposeful edge-case sample; not a random sample or human-reviewed labels.",
+  "total": 18,
+  "rows": [
+    {
+      "reason": "ambiguous pearl; title mentions natural",
+      "row": {
+        "product_name": "GG 21\" Natural Purple Keshi Pearl Chain Necklace Coin Pearl Pendant Handmade For Lady",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Measurement unit": "100000015",
+          "Package size - length (cm)": "18",
+          "Fine or Fashion": "Fashion",
+          "Material": "Pearl",
+          "Gender": "Women",
+          "Item Type": "PENDANTS",
+          "CN": "Guangdong",
+          "Hign-concerned Chemical": "None",
+          "Metals Type": "Copper",
+          "Brand Name": "NoEnName_Null",
+          "each pack": "1",
+          "Package size - width (cm)": "16",
+          "Setting Material": "Pearl",
+          "Package weight": "0.100",
+          "Package size - height (cm)": "4",
+          "Sold in": "sell_by_piece"
+        },
+        "price": 26.0,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fashion Jewelry",
+        "cate_lv2_desc_cn": "流行饰品",
+        "cate_lv3_desc": "Pendants",
+        "cate_lv3_desc_cn": "项链吊坠",
+        "cate_lv4_desc": "Pendants",
+        "cate_lv4_desc_cn": "项链吊坠",
+        "cate_lv5_desc": "Pendants",
+        "cate_lv5_desc_cn": "项链吊坠",
+        "hs_code": "7116102500",
+        "task_id": 1,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: GG 21\" Natural Purple Keshi Pearl Chain Necklace Coin Pearl Pendant Handmade For Lady\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Measurement unit\":\"100000015\",\"Package size - length (cm)\":\"18\",\"Fine or Fashion\":\"Fashion\",\"Material\":\"Pearl\",\"Gender\":\"Women\",\"Item Type\":\"PENDANTS\",\"CN\":\"Guangdong\",\"Hign-concerned Chemical\":\"None\",\"Metals Type\":\"Copper\",\"Brand Name\":\"NoEnName_Null\",\"each pack\":\"1\",\"Package size - width (cm)\":\"16\",\"Setting Material\":\"Pearl\",\"Package weight\":\"0.100\",\"Package size - height (cm)\":\"4\",\"Sold in\":\"sell_by_piece\"}\nProduct Price: 26.0 USD\nProduct Category: Jewelry & Accessories -> Fashion Jewelry -> Pendants\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 2,
+        "task_id": 1,
+        "code": "7116102500",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "pendants",
+            "citation": "Item Type: PENDANTS"
+          },
+          "material": {
+            "value": "pearl",
+            "citation": "Material: Pearl"
+          },
+          "material_percentage": null,
+          "metals_type": {
+            "value": "copper",
+            "citation": "Metals Type: Copper"
+          },
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "missing",
+            "detail": "pearl_type is unknown"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ],
+        "review_flags": [
+          "711610_material_percentage_not_checked"
+        ]
+      }
+    },
+    {
+      "reason": "ambiguous pearl without metal",
+      "row": {
+        "product_name": "Grade A 3-4mm White Natural Freshwater Pearls Rice Loose Spacer Beads for Jewelry Making DIY Necklace Bracelet Accessories 34cm",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Metal Type": "None",
+          "Measurement unit": "100000015",
+          "Pearl Shape": "Irregular",
+          "Fine or Fashion": "Fashion",
+          "Material": "Pearl",
+          "Item Type": "beads",
+          "Model Number": "c",
+          "Hign-concerned Chemical": "None",
+          "Outer Diameter": "size",
+          "Brand Name": "NoEnName_Null",
+          "each pack": "1",
+          "size": "3-4mm",
+          "Pearl Type": "Freshwater Pearls",
+          "Pearl Quality": "A",
+          "Item Shape": "Irregular",
+          "Sold in": "sell_by_piece",
+          "Item Weight": "6g"
+        },
+        "price": null,
+        "currency_code": null,
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fashion Jewelry",
+        "cate_lv2_desc_cn": "流行饰品",
+        "cate_lv3_desc": "Beads",
+        "cate_lv3_desc_cn": "珠子",
+        "cate_lv4_desc": "Beads",
+        "cate_lv4_desc_cn": "珠子",
+        "cate_lv5_desc": "Beads",
+        "cate_lv5_desc_cn": "珠子",
+        "hs_code": "7116101000",
+        "task_id": 233,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: Grade A 3-4mm White Natural Freshwater Pearls Rice Loose Spacer Beads for Jewelry Making DIY Necklace Bracelet Accessories 34cm\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Metal Type\":\"None\",\"Measurement unit\":\"100000015\",\"Pearl Shape\":\"Irregular\",\"Fine or Fashion\":\"Fashion\",\"Material\":\"Pearl\",\"Item Type\":\"beads\",\"Model Number\":\"c\",\"Hign-concerned Chemical\":\"None\",\"Outer Diameter\":\"size\",\"Brand Name\":\"NoEnName_Null\",\"each pack\":\"1\",\"size\":\"3-4mm\",\"Pearl Type\":\"Freshwater Pearls\",\"Pearl Quality\":\"A\",\"Item Shape\":\"Irregular\",\"Sold in\":\"sell_by_piece\",\"Item Weight\":\"6g\"}\nProduct Price: nan nan\nProduct Category: Jewelry & Accessories -> Fashion Jewelry -> Beads\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 234,
+        "task_id": 233,
+        "code": "7116101000",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "beads",
+            "citation": "Item Type: beads"
+          },
+          "material": {
+            "value": "pearl",
+            "citation": "Material: Pearl"
+          },
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "missing",
+            "detail": "pearl_type is unknown"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ],
+        "review_flags": [
+          "711610_material_percentage_not_checked"
+        ]
+      }
+    },
+    {
+      "reason": "explicit natural pearl without jewelry context",
+      "row": {
+        "product_name": "2pc Natural Oval Baroque Pearl Pendants Gold Plated Double Hole Connector for Fashion Jewelry Making Diy Women Necklace Bracelet",
+        "product_attributes": {
+          "Brand Name": "NoEnName_Null",
+          "Origin": "Mainland China",
+          "each pack": "2",
+          "Measurement unit": "100000015",
+          "Material": "Natural Pearl",
+          "Item Type": "jewelry findings",
+          "CN": "Zhejiang",
+          "Jewelry Findings Type": "Connectors",
+          "Model Number": "128-SZ240724007A",
+          "Sold in": "sell_by_lot",
+          "Hign-concerned Chemical": "None",
+          "Item Weight": "1"
+        },
+        "price": null,
+        "currency_code": null,
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Jewelry Making",
+        "cate_lv2_desc_cn": "珠宝饰品手作",
+        "cate_lv3_desc": "Jewelry Findings & Components锛_ew锛",
+        "cate_lv3_desc_cn": "首饰配件和部件（新）",
+        "cate_lv4_desc": "Jewelry Findings & Components(Old, Obsolete)",
+        "cate_lv4_desc_cn": "Jewelry Findings & Components(Old, Obsolete)",
+        "cate_lv5_desc": "棣_グ__欢___浠讹_灏_____",
+        "cate_lv5_desc_cn": "首饰配件和部件（将停用）",
+        "hs_code": "7116101000",
+        "task_id": 261,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: 2pc Natural Oval Baroque Pearl Pendants Gold Plated Double Hole Connector for Fashion Jewelry Making Diy Women Necklace Bracelet\nProduct Attributes: {\"Brand Name\":\"NoEnName_Null\",\"Origin\":\"Mainland China\",\"each pack\":\"2\",\"Measurement unit\":\"100000015\",\"Material\":\"Natural Pearl\",\"Item Type\":\"jewelry findings\",\"CN\":\"Zhejiang\",\"Jewelry Findings Type\":\"Connectors\",\"Model Number\":\"128-SZ240724007A\",\"Sold in\":\"sell_by_lot\",\"Hign-concerned Chemical\":\"None\",\"Item Weight\":\"1\"}\nProduct Price: nan nan\nProduct Category: Jewelry & Accessories -> Jewelry Making -> Jewelry Findings & Components锛_ew锛\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 262,
+        "task_id": 261,
+        "code": "7116101000",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "jewelry findings",
+            "citation": "Item Type: jewelry findings"
+          },
+          "material": {
+            "value": "natural pearl",
+            "citation": "Material: Natural Pearl"
+          },
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": null,
+          "pearl_type": {
+            "value": "natural",
+            "citation": "Material: Natural Pearl"
+          }
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='natural pearl'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "pass",
+            "detail": "pearl_type='natural'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "pass",
+            "detail": "material='natural pearl'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "pass",
+            "detail": "material='natural pearl'"
+          }
+        ],
+        "review_flags": [
+          "711610_material_percentage_not_checked"
+        ]
+      }
+    },
+    {
+      "reason": "pearl origin only in title",
+      "row": {
+        "product_name": "30-40pcs/lot White Pink Purple Natural Freshwater Cultured Pearls Irregular Beads For Women DIY Jewelry Making Necklace Bracelet",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Metal Type": "None,None",
+          "Usage": "For Jewelry Making",
+          "Measurement unit": "100000015",
+          "Pearl Shape": "Irregular",
+          "One Strand Length": "35cm",
+          "Package size - length (cm)": "20",
+          "Color": "Pink Purple White",
+          "Fine or Fashion": "Fashion",
+          "Quantity": "30-40pcs/lot",
+          "Material": "Pearl",
+          "Item Type": "beads",
+          "Model Number": "W-BTA151",
+          "Hign-concerned Chemical": "None",
+          "Brand Name": "Beadia",
+          "Outer Diameter": "6mm",
+          "each pack": "30",
+          "Package size - width (cm)": "15",
+          "Pearl Type": "Freshwater Pearls",
+          "Pearl Quality": "AAA",
+          "Package weight": "0.050",
+          "Item Shape": "Irregular",
+          "Package size - height (cm)": "10",
+          "Sold in": "sell_by_lot",
+          "Item Weight": "35g"
+        },
+        "price": 7.9,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fashion Jewelry",
+        "cate_lv2_desc_cn": "流行饰品",
+        "cate_lv3_desc": "Beads",
+        "cate_lv3_desc_cn": "珠子",
+        "cate_lv4_desc": "Beads",
+        "cate_lv4_desc_cn": "珠子",
+        "cate_lv5_desc": "Beads",
+        "cate_lv5_desc_cn": "珠子",
+        "hs_code": "7101223000",
+        "task_id": 269,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: 30-40pcs/lot White Pink Purple Natural Freshwater Cultured Pearls Irregular Beads For Women DIY Jewelry Making Necklace Bracelet\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Metal Type\":\"None,None\",\"Usage\":\"For Jewelry Making\",\"Measurement unit\":\"100000015\",\"Pearl Shape\":\"Irregular\",\"One Strand Length\":\"35cm\",\"Package size - length (cm)\":\"20\",\"Color\":\"Pink Purple White\",\"Fine or Fashion\":\"Fashion\",\"Quantity\":\"30-40pcs/lot\",\"Material\":\"Pearl\",\"Item Type\":\"beads\",\"Model Number\":\"W-BTA151\",\"Hign-concerned Chemical\":\"None\",\"Brand Name\":\"Beadia\",\"Outer Diameter\":\"6mm\",\"each pack\":\"30\",\"Package size - width (cm)\":\"15\",\"Pearl Type\":\"Freshwater Pearls\",\"Pearl Quality\":\"AAA\",\"Package weight\":\"0.050\",\"Item Shape\":\"Irregular\",\"Package size - height (cm)\":\"10\",\"Sold in\":\"sell_by_lot\",\"Item Weight\":\"35g\"}\nProduct Price: 7.899999999999999 USD\nProduct Category: Jewelry & Accessories -> Fashion Jewelry -> Beads\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 270,
+        "task_id": 269,
+        "code": "7101223000",
+        "status": "verified",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "beads",
+            "citation": "Item Type: beads"
+          },
+          "material": {
+            "value": "pearl",
+            "citation": "Material: Pearl"
+          },
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ],
+        "review_flags": [
+          "710122_pearl_origin_not_checked"
+        ]
+      }
+    },
+    {
+      "reason": "stone labeled Fashion",
+      "row": {
+        "product_name": "9x6mm Oval Natural Stone Pink Jade Chalcedony Beads Loose Beads for Jewelry Making Supplies DIY Bracelets Accessories 15''",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Stone Name": "Jade",
+          "Size": "9x6mm",
+          "Package size - length (cm)": "15",
+          "Fine or Fashion": "Fashion",
+          "Suit": "For Jewelry Making DIY Bracelet Pendant Necklace Material Accessories",
+          "Outer Diameter": "9mm",
+          "each pack": "1",
+          "Jewelry Type 3": "Spacer beads",
+          "Jewelry Type 2": "Beads for jewelry making",
+          "Jewelry Type 1": "Charms Bracelet,Accessories",
+          "Package size - height (cm)": "15",
+          "Jewelry Type 5": "Women's Bracelet Necklace",
+          "Jewelry Type 4": "Handmade by hand DIY Bead Perles",
+          "Metal Type": "None",
+          "Measurement unit": "100000015",
+          "is_Customized": "Yes",
+          "Material": "Stone",
+          "Item Type": "beads",
+          "Model Number": "XI1816",
+          "Brand Name": "xilitata",
+          "Package size - width (cm)": "15",
+          "Length": "15inches/38cm",
+          "Package weight": "0.030",
+          "Item Shape": "Oval Shape",
+          "Sold in": "sell_by_piece",
+          "Item Weight": "18g"
+        },
+        "price": 6.46,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fashion Jewelry",
+        "cate_lv2_desc_cn": "流行饰品",
+        "cate_lv3_desc": "Beads",
+        "cate_lv3_desc_cn": "珠子",
+        "cate_lv4_desc": "Beads",
+        "cate_lv4_desc_cn": "珠子",
+        "cate_lv5_desc": "Beads",
+        "cate_lv5_desc_cn": "珠子",
+        "hs_code": "7103991000",
+        "task_id": 8,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: 9x6mm Oval Natural Stone Pink Jade Chalcedony Beads Loose Beads for Jewelry Making Supplies DIY Bracelets Accessories 15''\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Stone Name\":\"Jade\",\"Size\":\"9x6mm\",\"Package size - length (cm)\":\"15\",\"Fine or Fashion\":\"Fashion\",\"Suit\":\"For Jewelry Making DIY Bracelet Pendant Necklace Material Accessories\",\"Outer Diameter\":\"9mm\",\"each pack\":\"1\",\"Jewelry Type 3\":\"Spacer beads\",\"Jewelry Type 2\":\"Beads for jewelry making\",\"Jewelry Type 1\":\"Charms Bracelet,Accessories\",\"Package size - height (cm)\":\"15\",\"Jewelry Type 5\":\"Women's Bracelet Necklace\",\"Jewelry Type 4\":\"Handmade by hand DIY Bead Perles\",\"Metal Type\":\"None\",\"Measurement unit\":\"100000015\",\"is_Customized\":\"Yes\",\"Material\":\"Stone\",\"Item Type\":\"beads\",\"Model Number\":\"XI1816\",\"Brand Name\":\"xilitata\",\"Package size - width (cm)\":\"15\",\"Length\":\"15inches/38cm\",\"Package weight\":\"0.030\",\"Item Shape\":\"Oval Shape\",\"Sold in\":\"sell_by_piece\",\"Item Weight\":\"18g\"}\nProduct Price: 6.46 USD\nProduct Category: Jewelry & Accessories -> Fashion Jewelry -> Beads\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 9,
+        "task_id": 8,
+        "code": "7103991000",
+        "status": "verified",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "beads",
+            "citation": "Item Type: beads"
+          },
+          "material": {
+            "value": "stone",
+            "citation": "Material: Stone"
+          },
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='stone'"
+          }
+        ],
+        "review_flags": [
+          "stone_type_not_checked_for_code"
+        ]
+      }
+    },
+    {
+      "reason": "missing material labeled Fine",
+      "row": {
+        "product_name": "High Quality Natural Genuine Flash Blue Light Moonstone Smooth Round Loose Beads For DIY Bracelet Making Jewelry Accessory",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Measurement unit": "100000015",
+          "Package size - length (cm)": "10",
+          "Fine or Fashion": "Fine",
+          "Item Type": "beads",
+          "Model Number": "JDYGD28",
+          "Metals Type": "None",
+          "Hign-concerned Chemical": "None",
+          "Main Stone": "Moon Stone",
+          "Brand Name": "buy bao ji",
+          "Certificate Number": "KT2505K062272",
+          "each pack": "90",
+          "Package size - width (cm)": "8",
+          "Item Height": "approx 4/6/8/10/mm",
+          "Package weight": "0.060",
+          "Item Shape": "Round Shape",
+          "Package size - height (cm)": "3",
+          "Sold in": "sell_by_lot",
+          "Item Weight": "11g/22g/38g/58g,approx 11g/22g/38g/58g",
+          "Certificate": "Yes",
+          "Certificate Type": "Third Party Appraisal"
+        },
+        "price": 42.625,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fine Jewelry",
+        "cate_lv2_desc_cn": "精品珠宝",
+        "cate_lv3_desc": "Beads",
+        "cate_lv3_desc_cn": "珠子",
+        "cate_lv4_desc": "Beads",
+        "cate_lv4_desc_cn": "Beads",
+        "cate_lv5_desc": "___",
+        "cate_lv5_desc_cn": "珠子",
+        "hs_code": "7103991000",
+        "task_id": 70,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: High Quality Natural Genuine Flash Blue Light Moonstone Smooth Round Loose Beads For DIY Bracelet Making Jewelry Accessory\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Measurement unit\":\"100000015\",\"Package size - length (cm)\":\"10\",\"Fine or Fashion\":\"Fine\",\"Item Type\":\"beads\",\"Model Number\":\"JDYGD28\",\"Metals Type\":\"None\",\"Hign-concerned Chemical\":\"None\",\"Main Stone\":\"Moon Stone\",\"Brand Name\":\"buy bao ji\",\"Certificate Number\":\"KT2505K062272\",\"each pack\":\"90\",\"Package size - width (cm)\":\"8\",\"Item Height\":\"approx 4/6/8/10/mm\",\"Package weight\":\"0.060\",\"Item Shape\":\"Round Shape\",\"Package size - height (cm)\":\"3\",\"Sold in\":\"sell_by_lot\",\"Item Weight\":\"11g/22g/38g/58g,approx 11g/22g/38g/58g\",\"Certificate\":\"Yes\",\"Certificate Type\":\"Third Party Appraisal\"}\nProduct Price: 42.625 USD\nProduct Category: Jewelry & Accessories -> Fine Jewelry -> Beads\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 71,
+        "task_id": 70,
+        "code": "7103991000",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "beads",
+            "citation": "Item Type: beads"
+          },
+          "material": null,
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": {
+            "value": "fine",
+            "citation": "Fine or Fashion: Fine"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ],
+        "review_flags": [
+          "stone_type_not_checked_for_code"
+        ]
+      }
+    },
+    {
+      "reason": "named stone labeled Fashion",
+      "row": {
+        "product_name": "4/6/8/10/12mm Natural Stone Red Rhodonite Smooth Round traditional Beads For Jewelry Making DIY Earrings Bracelet 15\" Wholesales",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Diy Beads": "Spacer Beads Accessories",
+          "Package size - length (cm)": "5",
+          "Size": "4mm/6mm/8mm/10mm/12mm/14mm",
+          "Fine or Fashion": "Fashion",
+          "Round Beads": "Diy Charm Bracelet Necklace Pendant",
+          "Main Stone": "None",
+          "each pack": "1",
+          "Suit Bijoux": "Making Bracelet ,Necklace ,DIY Jewelry Beads For Jewelry Making",
+          "Item Height": "5",
+          "Package size - height (cm)": "5",
+          "Usage": "Diy Jewelry, Making bracelet ,necklace, earring",
+          "Measurement unit": "100000015",
+          "Color": "Red and pink",
+          "Quantity": "About 92pcs/62pcs/46pcs/36pcs/30pcs/26pcs",
+          "Material": "Red Rhodonite",
+          "Item Type": "beads",
+          "Model Number": "023",
+          "Brand Name": "NoEnName_Null",
+          "Jewelry Type": "Beads for jewelry making",
+          "Package size - width (cm)": "5",
+          "Package weight": "0.050",
+          "Item Shape": "Round Shape",
+          "Sold in": "sell_by_piece",
+          "Item Weight": "50",
+          "Certificate": "No"
+        },
+        "price": 58.328,
+        "currency_code": "CNY",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fine Jewelry",
+        "cate_lv2_desc_cn": "精品珠宝",
+        "cate_lv3_desc": "Beads",
+        "cate_lv3_desc_cn": "珠子",
+        "cate_lv4_desc": "Beads",
+        "cate_lv4_desc_cn": "Beads",
+        "cate_lv5_desc": "___",
+        "cate_lv5_desc_cn": "珠子",
+        "hs_code": "7103991000",
+        "task_id": 236,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: 4/6/8/10/12mm Natural Stone Red Rhodonite Smooth Round traditional Beads For Jewelry Making DIY Earrings Bracelet 15\" Wholesales\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Diy Beads\":\"Spacer Beads Accessories\",\"Package size - length (cm)\":\"5\",\"Size\":\"4mm/6mm/8mm/10mm/12mm/14mm\",\"Fine or Fashion\":\"Fashion\",\"Round Beads\":\"Diy Charm Bracelet Necklace Pendant\",\"Main Stone\":\"None\",\"each pack\":\"1\",\"Suit Bijoux\":\"Making Bracelet ,Necklace ,DIY Jewelry Beads For Jewelry Making\",\"Item Height\":\"5\",\"Package size - height (cm)\":\"5\",\"Usage\":\"Diy Jewelry, Making bracelet ,necklace, earring\",\"Measurement unit\":\"100000015\",\"Color\":\"Red and pink\",\"Quantity\":\"About 92pcs/62pcs/46pcs/36pcs/30pcs/26pcs\",\"Material\":\"Red Rhodonite\",\"Item Type\":\"beads\",\"Model Number\":\"023\",\"Brand Name\":\"NoEnName_Null\",\"Jewelry Type\":\"Beads for jewelry making\",\"Package size - width (cm)\":\"5\",\"Package weight\":\"0.050\",\"Item Shape\":\"Round Shape\",\"Sold in\":\"sell_by_piece\",\"Item Weight\":\"50\",\"Certificate\":\"No\"}\nProduct Price: 58.328 CNY\nProduct Category: Jewelry & Accessories -> Fine Jewelry -> Beads\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 237,
+        "task_id": 236,
+        "code": "7103991000",
+        "status": "verified",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "beads",
+            "citation": "Item Type: beads"
+          },
+          "material": {
+            "value": "red rhodonite",
+            "citation": "Material: Red Rhodonite"
+          },
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='red rhodonite'"
+          }
+        ],
+        "review_flags": [
+          "stone_type_not_checked_for_code"
+        ]
+      }
+    },
+    {
+      "reason": "synthetic-stone code with unspecified category",
+      "row": {
+        "product_name": "Sapphire super large water drop natural background white corundum water drop drilling pear shape hardness 9 super flash",
+        "product_attributes": {
+          "Brand Name": "NoEnName_Null",
+          "Origin": "Mainland China",
+          "each pack": "1",
+          "Measurement unit": "100000015",
+          "Package size - width (cm)": "10",
+          "Package size - length (cm)": "10",
+          "Package weight": "0.100",
+          "Material": "White corundum",
+          "Item Type": "jewelry findings",
+          "Package size - height (cm)": "10",
+          "Sold in": "sell_by_piece",
+          "Hign-concerned Chemical": "None"
+        },
+        "price": 21.0,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Jewelry Making",
+        "cate_lv2_desc_cn": "珠宝饰品手作",
+        "cate_lv3_desc": "Jewelry Findings & Components锛_ew锛",
+        "cate_lv3_desc_cn": "首饰配件和部件（新）",
+        "cate_lv4_desc": "Jewelry Making Ring Embryos & Accessories",
+        "cate_lv4_desc_cn": "珠宝制作戒指胚与配件",
+        "cate_lv5_desc": "Jewelry Making Ring Embryos & Accessories",
+        "cate_lv5_desc_cn": "珠宝制作戒指胚与配件",
+        "hs_code": "7104991000",
+        "task_id": 249,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: Sapphire super large water drop natural background white corundum water drop drilling pear shape hardness 9 super flash\nProduct Attributes: {\"Brand Name\":\"NoEnName_Null\",\"Origin\":\"Mainland China\",\"each pack\":\"1\",\"Measurement unit\":\"100000015\",\"Package size - width (cm)\":\"10\",\"Package size - length (cm)\":\"10\",\"Package weight\":\"0.100\",\"Material\":\"White corundum\",\"Item Type\":\"jewelry findings\",\"Package size - height (cm)\":\"10\",\"Sold in\":\"sell_by_piece\",\"Hign-concerned Chemical\":\"None\"}\nProduct Price: 21.0 USD\nProduct Category: Jewelry & Accessories -> Jewelry Making -> Jewelry Findings & Components锛_ew锛\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 250,
+        "task_id": 249,
+        "code": "7104991000",
+        "status": "verified",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "jewelry findings",
+            "citation": "Item Type: jewelry findings"
+          },
+          "material": {
+            "value": "white corundum",
+            "citation": "Material: White corundum"
+          },
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": null,
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='white corundum'"
+          }
+        ],
+        "review_flags": [
+          "stone_type_not_checked_for_code"
+        ]
+      }
+    },
+    {
+      "reason": "missing material and Fine/Fashion",
+      "row": {
+        "product_name": "CT OHEH Premium Studded Necklace, Quality Materials, Refined Craftsmanship, Showcases High-End Style",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Measurement unit": "100000015",
+          "Necklace Type": "Pendant Necklaces",
+          "Gender": "Women",
+          "Item Type": "NECKLACES",
+          "Model Number": "Cartier",
+          "Metals Type": "Silver",
+          "Hign-concerned Chemical": "None",
+          "Main Stone": "Zircon",
+          "Brand Name": "NoEnName_Null",
+          "each pack": "1",
+          "Package weight": "null",
+          "is_customized": "Yes",
+          "Sold in": "sell_by_piece",
+          "Item Weight": "5g",
+          "Certificate": "No",
+          "Certificate Type": "GDTC"
+        },
+        "price": 557.6266666667,
+        "currency_code": "CNY",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fine Jewelry",
+        "cate_lv2_desc_cn": "精品珠宝",
+        "cate_lv3_desc": "Necklaces",
+        "cate_lv3_desc_cn": "项链",
+        "cate_lv4_desc": "Necklaces",
+        "cate_lv4_desc_cn": "项链",
+        "cate_lv5_desc": "Necklaces",
+        "cate_lv5_desc_cn": "项链",
+        "hs_code": "7113111000",
+        "task_id": 42,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: CT OHEH Premium Studded Necklace, Quality Materials, Refined Craftsmanship, Showcases High-End Style\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Measurement unit\":\"100000015\",\"Necklace Type\":\"Pendant Necklaces\",\"Gender\":\"Women\",\"Item Type\":\"NECKLACES\",\"Model Number\":\"Cartier\",\"Metals Type\":\"Silver\",\"Hign-concerned Chemical\":\"None\",\"Main Stone\":\"Zircon\",\"Brand Name\":\"NoEnName_Null\",\"each pack\":\"1\",\"Package weight\":\"null\",\"is_customized\":\"Yes\",\"Sold in\":\"sell_by_piece\",\"Item Weight\":\"5g\",\"Certificate\":\"No\",\"Certificate Type\":\"GDTC\"}\nProduct Price: 557.6266666666667 CNY\nProduct Category: Jewelry & Accessories -> Fine Jewelry -> Necklaces\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 43,
+        "task_id": 42,
+        "code": "7113111000",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "necklaces",
+            "citation": "Item Type: NECKLACES"
+          },
+          "material": null,
+          "material_percentage": null,
+          "metals_type": {
+            "value": "silver",
+            "citation": "Metals Type: Silver"
+          },
+          "fine_or_fashion": null,
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ],
+        "review_flags": [
+          "7113_missing_or_non_fine_category_not_checked"
+        ]
+      }
+    },
+    {
+      "reason": "missing Fine/Fashion",
+      "row": {
+        "product_name": "925 Sterling Silver Bead Caps, Silver Flower Spacer Bead End Caps For Jewelry Making Bulk, DIY Jewelry Accessories Supplies.",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Measurement unit": "100000013",
+          "Package size - length (cm)": "20",
+          "Material": "Metal",
+          "Item Type": "jewelry findings",
+          "CN": "Guangdong",
+          "Metals Type": "Silver",
+          "Hign-concerned Chemical": "None",
+          "Product Features": "Silver Bead Caps",
+          "Brand Name": "justneo",
+          "each pack": "1",
+          "Package size - width (cm)": "15",
+          "Package weight": "0.001",
+          "Jewelry Findings Type": "Bead Caps",
+          "Package size - height (cm)": "2",
+          "Sold in": "sell_by_piece"
+        },
+        "price": 1.6706666667,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Jewelry Making",
+        "cate_lv2_desc_cn": "珠宝饰品手作",
+        "cate_lv3_desc": "Jewelry Findings & Components锛_ew锛",
+        "cate_lv3_desc_cn": "首饰配件和部件（新）",
+        "cate_lv4_desc": "Jewelry Findings & Components(Old, Obsolete)",
+        "cate_lv4_desc_cn": "首饰配件和部件（将停用）",
+        "cate_lv5_desc": "Jewelry Findings & Components(Old, Obsolete)",
+        "cate_lv5_desc_cn": "首饰配件和部件（将停用）",
+        "hs_code": "7113115000",
+        "task_id": 58,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: 925 Sterling Silver Bead Caps, Silver Flower Spacer Bead End Caps For Jewelry Making Bulk, DIY Jewelry Accessories Supplies.\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Measurement unit\":\"100000013\",\"Package size - length (cm)\":\"20\",\"Material\":\"Metal\",\"Item Type\":\"jewelry findings\",\"CN\":\"Guangdong\",\"Metals Type\":\"Silver\",\"Hign-concerned Chemical\":\"None\",\"Product Features\":\"Silver Bead Caps\",\"Brand Name\":\"justneo\",\"each pack\":\"1\",\"Package size - width (cm)\":\"15\",\"Package weight\":\"0.001\",\"Jewelry Findings Type\":\"Bead Caps\",\"Package size - height (cm)\":\"2\",\"Sold in\":\"sell_by_piece\"}\nProduct Price: 1.670666666666667 USD\nProduct Category: Jewelry & Accessories -> Jewelry Making -> Jewelry Findings & Components锛_ew锛\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 59,
+        "task_id": 58,
+        "code": "7113115000",
+        "status": "verified",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "jewelry findings",
+            "citation": "Item Type: jewelry findings"
+          },
+          "material": {
+            "value": "metal",
+            "citation": "Material: Metal"
+          },
+          "material_percentage": null,
+          "metals_type": {
+            "value": "silver",
+            "citation": "Metals Type: Silver"
+          },
+          "fine_or_fashion": null,
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='metal'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ],
+        "review_flags": [
+          "7113_missing_or_non_fine_category_not_checked"
+        ]
+      }
+    },
+    {
+      "reason": "precious jewelry labeled Fashion",
+      "row": {
+        "product_name": "CxsJeremy 14K 585 Rose Gold 2.0 carat 7*9mm Oval Cut DF Color Moissanite Engagement Wedding Ring Halo Style Fine Diamond Jewelry",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Shape\\pattern": "Oval",
+          "Moissanite Color": "DEF",
+          "Occasion": "Engagement",
+          "Package size - length (cm)": "25",
+          "Fine or Fashion": "Fashion",
+          "Gender": "Women",
+          "Hign-concerned Chemical": "None",
+          "each pack": "1",
+          "Rings Type": "Bridal Sets",
+          "Setting Type": "Prong Setting",
+          "Style": "Classic",
+          "Occassion": "Anniversary / Daily / Wedding / Gift / Party",
+          "Package size - height (cm)": "7",
+          "Customized Type": "Photo",
+          "Metal Type": "9K/ 10K/ 14K/ 18K Gold",
+          "Measurement unit": "100000015",
+          "Stamp": "G9K/G10K/G14K/G18K depend on your order",
+          "Moissanite Clarity": "VVS",
+          "Surface Width": "11mm",
+          "Material": "Moissanite",
+          "Item Type": "Customized Rings",
+          "Main Stone Weight": "Oval Cut Moissanite 2 Carat 7*9mm",
+          "Model Number": "CR-0461",
+          "Metals Type": "Rose Gold",
+          "Brand Name": "CxsJeremy",
+          "Package size - width (cm)": "20",
+          "Package weight": "0.250",
+          "Sold in": "sell_by_piece"
+        },
+        "price": 564.0,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Customized Jewelry",
+        "cate_lv2_desc_cn": "定制珠宝饰品",
+        "cate_lv3_desc": "Customized Rings",
+        "cate_lv3_desc_cn": "定制戒指",
+        "cate_lv4_desc": "Customized Rings",
+        "cate_lv4_desc_cn": "定制戒指",
+        "cate_lv5_desc": "Customized Rings",
+        "cate_lv5_desc_cn": "定制戒指",
+        "hs_code": "7113195025",
+        "task_id": 238,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: CxsJeremy 14K 585 Rose Gold 2.0 carat 7*9mm Oval Cut DF Color Moissanite Engagement Wedding Ring Halo Style Fine Diamond Jewelry\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Shape\\\\pattern\":\"Oval\",\"Moissanite Color\":\"DEF\",\"Occasion\":\"Engagement\",\"Package size - length (cm)\":\"25\",\"Fine or Fashion\":\"Fashion\",\"Gender\":\"Women\",\"Hign-concerned Chemical\":\"None\",\"each pack\":\"1\",\"Rings Type\":\"Bridal Sets\",\"Setting Type\":\"Prong Setting\",\"Style\":\"Classic\",\"Occassion\":\"Anniversary / Daily / Wedding / Gift / Party\",\"Package size - height (cm)\":\"7\",\"Customized Type\":\"Photo\",\"Metal Type\":\"9K/ 10K/ 14K/ 18K Gold\",\"Measurement unit\":\"100000015\",\"Stamp\":\"G9K/G10K/G14K/G18K depend on your order\",\"Moissanite Clarity\":\"VVS\",\"Surface Width\":\"11mm\",\"Material\":\"Moissanite\",\"Item Type\":\"Customized Rings\",\"Main Stone Weight\":\"Oval Cut Moissanite 2 Carat 7*9mm\",\"Model Number\":\"CR-0461\",\"Metals Type\":\"Rose Gold\",\"Brand Name\":\"CxsJeremy\",\"Package size - width (cm)\":\"20\",\"Package weight\":\"0.250\",\"Sold in\":\"sell_by_piece\"}\nProduct Price: 564.0 USD\nProduct Category: Jewelry & Accessories -> Customized Jewelry -> Customized Rings\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 239,
+        "task_id": 238,
+        "code": "7113195025",
+        "status": "verified",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "customized rings",
+            "citation": "Item Type: Customized Rings"
+          },
+          "material": {
+            "value": "moissanite",
+            "citation": "Material: Moissanite"
+          },
+          "material_percentage": null,
+          "metals_type": {
+            "value": "rose gold",
+            "citation": "Metals Type: Rose Gold"
+          },
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='moissanite'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='rose gold'"
+          }
+        ],
+        "review_flags": [
+          "7113_missing_or_non_fine_category_not_checked"
+        ]
+      }
+    },
+    {
+      "reason": "precious jewelry labeled Fashion",
+      "row": {
+        "product_name": "925 Sterling Silver Bracelet necklace Shell Pendant  for  DIY Jewelry Making Making Handmade Beading charms Fittings",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Measurement unit": "100000015",
+          "Package size - length (cm)": "6",
+          "Fine or Fashion": "Fashion",
+          "Charms Type": "Nautical",
+          "Material": "Metal",
+          "Item Type": "CHARMS",
+          "Metals Type": "Silver",
+          "Brand Name": "NoEnName_Null",
+          "each pack": "1",
+          "Package size - width (cm)": "7",
+          "Package weight": "0.020",
+          "Style": "Vintage",
+          "Package size - height (cm)": "13",
+          "Sold in": "sell_by_piece"
+        },
+        "price": 3.05,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fashion Jewelry",
+        "cate_lv2_desc_cn": "流行饰品",
+        "cate_lv3_desc": "Charms",
+        "cate_lv3_desc_cn": "小吊坠",
+        "cate_lv4_desc": "Charms",
+        "cate_lv4_desc_cn": "小吊坠",
+        "cate_lv5_desc": "Charms",
+        "cate_lv5_desc_cn": "小吊坠",
+        "hs_code": "7113115000",
+        "task_id": 247,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: 925 Sterling Silver Bracelet necklace Shell Pendant  for  DIY Jewelry Making Making Handmade Beading charms Fittings\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Measurement unit\":\"100000015\",\"Package size - length (cm)\":\"6\",\"Fine or Fashion\":\"Fashion\",\"Charms Type\":\"Nautical\",\"Material\":\"Metal\",\"Item Type\":\"CHARMS\",\"Metals Type\":\"Silver\",\"Brand Name\":\"NoEnName_Null\",\"each pack\":\"1\",\"Package size - width (cm)\":\"7\",\"Package weight\":\"0.020\",\"Style\":\"Vintage\",\"Package size - height (cm)\":\"13\",\"Sold in\":\"sell_by_piece\"}\nProduct Price: 3.05 USD\nProduct Category: Jewelry & Accessories -> Fashion Jewelry -> Charms\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 248,
+        "task_id": 247,
+        "code": "7113115000",
+        "status": "verified",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "charms",
+            "citation": "Item Type: CHARMS"
+          },
+          "material": {
+            "value": "metal",
+            "citation": "Material: Metal"
+          },
+          "material_percentage": null,
+          "metals_type": {
+            "value": "silver",
+            "citation": "Metals Type: Silver"
+          },
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='metal'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ],
+        "review_flags": [
+          "7113_missing_or_non_fine_category_not_checked"
+        ]
+      }
+    },
+    {
+      "reason": "missing material and metal labeled Fine",
+      "row": {
+        "product_name": "Vintage Apricot Leaf Droplet Enamel Hollow out rings for women New in Chinese Style Gradient Purple Ring Vintage Jewelry Gift",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Shape\\pattern": "Plant",
+          "Occasion": "Wedding",
+          "Package size - length (cm)": "10",
+          "Fine or Fashion": "Fine",
+          "Gender": "Women",
+          "Hign-concerned Chemical": "None",
+          "Main Stone": "Zircon",
+          "each pack": "1",
+          "Side Stone": "Crystal",
+          "Rings Type": "Cocktail Ring",
+          "Setting Type": "Tension Setting",
+          "Style": "Classic",
+          "is_customized": "Yes",
+          "Package size - height (cm)": "1",
+          "Measurement unit": "100000015",
+          "Metal Material": "Silver plating",
+          "Item Type": "Rings",
+          "Model Number": "JZ0001108 JZ0001109",
+          "Metals Type": "None",
+          "CertificateType": "Third Party Appraisal",
+          "Brand Name": "NoEnName_Null",
+          "Certificate Number": "JZ0001108 JZ0001109",
+          "Package size - width (cm)": "10",
+          "Package weight": "0.010",
+          "Sold in": "sell_by_piece",
+          "Item Weight": "0.01",
+          "Certificate": "No"
+        },
+        "price": null,
+        "currency_code": null,
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fine Jewelry",
+        "cate_lv2_desc_cn": "精品珠宝",
+        "cate_lv3_desc": "Rings",
+        "cate_lv3_desc_cn": "戒指",
+        "cate_lv4_desc": "Rings",
+        "cate_lv4_desc_cn": "Rings",
+        "cate_lv5_desc": "___",
+        "cate_lv5_desc_cn": "戒指",
+        "hs_code": "7116200500",
+        "task_id": 234,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: Vintage Apricot Leaf Droplet Enamel Hollow out rings for women New in Chinese Style Gradient Purple Ring Vintage Jewelry Gift\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Shape\\\\pattern\":\"Plant\",\"Occasion\":\"Wedding\",\"Package size - length (cm)\":\"10\",\"Fine or Fashion\":\"Fine\",\"Gender\":\"Women\",\"Hign-concerned Chemical\":\"None\",\"Main Stone\":\"Zircon\",\"each pack\":\"1\",\"Side Stone\":\"Crystal\",\"Rings Type\":\"Cocktail Ring\",\"Setting Type\":\"Tension Setting\",\"Style\":\"Classic\",\"is_customized\":\"Yes\",\"Package size - height (cm)\":\"1\",\"Measurement unit\":\"100000015\",\"Metal Material\":\"Silver plating\",\"Item Type\":\"Rings\",\"Model Number\":\"JZ0001108 JZ0001109\",\"Metals Type\":\"None\",\"CertificateType\":\"Third Party Appraisal\",\"Brand Name\":\"NoEnName_Null\",\"Certificate Number\":\"JZ0001108 JZ0001109\",\"Package size - width (cm)\":\"10\",\"Package weight\":\"0.010\",\"Sold in\":\"sell_by_piece\",\"Item Weight\":\"0.01\",\"Certificate\":\"No\"}\nProduct Price: nan nan\nProduct Category: Jewelry & Accessories -> Fine Jewelry -> Rings\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 235,
+        "task_id": 234,
+        "code": "7116200500",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "rings",
+            "citation": "Item Type: Rings"
+          },
+          "material": null,
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": {
+            "value": "fine",
+            "citation": "Fine or Fashion: Fine"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ],
+        "review_flags": [
+          "711620_fine_fashion_not_distinguished"
+        ]
+      }
+    },
+    {
+      "reason": "missing material and metal labeled Fine",
+      "row": {
+        "product_name": "Cui Color Bracelet, Women's Ice Type Floating Flower Jade, Ice Transparent Bracelet Beads",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Measurement unit": "100000015",
+          "Occasion": "party",
+          "Fine or Fashion": "Fine",
+          "Gender": "LOVERS'",
+          "Metals Type": "None",
+          "Main Stone": "Quartz",
+          "Brand Name": "NoEnName_Null",
+          "each pack": "1",
+          "Side Stone": "Other Natrual material",
+          "Style": "Classic",
+          "is_customized": "No",
+          "Sold in": "sell_by_piece",
+          "Bracelets Type": "Strand Bracelets",
+          "Item Weight": "0.15",
+          "Certificate": "No",
+          "Certificate Type": "CNAS"
+        },
+        "price": null,
+        "currency_code": null,
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fine Jewelry",
+        "cate_lv2_desc_cn": "精品珠宝",
+        "cate_lv3_desc": "Bracelets",
+        "cate_lv3_desc_cn": "手链",
+        "cate_lv4_desc": "Bracelets",
+        "cate_lv4_desc_cn": "手链",
+        "cate_lv5_desc": "Bracelets",
+        "cate_lv5_desc_cn": "手链",
+        "hs_code": "7116200500",
+        "task_id": 253,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: Cui Color Bracelet, Women's Ice Type Floating Flower Jade, Ice Transparent Bracelet Beads\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Measurement unit\":\"100000015\",\"Occasion\":\"party\",\"Fine or Fashion\":\"Fine\",\"Gender\":\"LOVERS'\",\"Metals Type\":\"None\",\"Main Stone\":\"Quartz\",\"Brand Name\":\"NoEnName_Null\",\"each pack\":\"1\",\"Side Stone\":\"Other Natrual material\",\"Style\":\"Classic\",\"is_customized\":\"No\",\"Sold in\":\"sell_by_piece\",\"Bracelets Type\":\"Strand Bracelets\",\"Item Weight\":\"0.15\",\"Certificate\":\"No\",\"Certificate Type\":\"CNAS\"}\nProduct Price: nan nan\nProduct Category: Jewelry & Accessories -> Fine Jewelry -> Bracelets\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 254,
+        "task_id": 253,
+        "code": "7116200500",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": null,
+          "material": null,
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": {
+            "value": "fine",
+            "citation": "Fine or Fashion: Fine"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ],
+        "review_flags": [
+          "711620_fine_fashion_not_distinguished"
+        ]
+      }
+    },
+    {
+      "reason": "stone jewelry labeled Fashion",
+      "row": {
+        "product_name": "18K Gold Color Brass and Zircon Flower Charms Pendants High Quality Jewelry Making Necklace Earrings Accessories for Women",
+        "product_attributes": {
+          "Origin": "Mainland China",
+          "Shape\\pattern": "Plant",
+          "Measurement unit": "100000015",
+          "Pendants Type": "SOLITAIRE",
+          "Package size - length (cm)": "14",
+          "Fine or Fashion": "Fashion",
+          "Color": "18K Gold Color",
+          "Standard": "EU Environmental Standards",
+          "Material": "Brass and Zircon,cubic zirconia",
+          "CN": "Zhejiang",
+          "Gender": "Unisex",
+          "Item Type": "PENDANTS",
+          "Model Number": "47397-D-6-OK",
+          "Metals Type": "None",
+          "Hign-concerned Chemical": "None",
+          "Brand Name": "Rosediy",
+          "each pack": "4",
+          "Package size - width (cm)": "7",
+          "Setting Material": "Zircon",
+          "Package weight": "0.030",
+          "Style": "TRENDY",
+          "Package size - height (cm)": "3",
+          "Sold in": "sell_by_lot"
+        },
+        "price": 4.2,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Fashion Jewelry",
+        "cate_lv2_desc_cn": "流行饰品",
+        "cate_lv3_desc": "Pendants",
+        "cate_lv3_desc_cn": "项链吊坠",
+        "cate_lv4_desc": "Pendants",
+        "cate_lv4_desc_cn": "项链吊坠",
+        "cate_lv5_desc": "Pendants",
+        "cate_lv5_desc_cn": "项链吊坠",
+        "hs_code": "7116200500",
+        "task_id": 2,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: 18K Gold Color Brass and Zircon Flower Charms Pendants High Quality Jewelry Making Necklace Earrings Accessories for Women\nProduct Attributes: {\"Origin\":\"Mainland China\",\"Shape\\\\pattern\":\"Plant\",\"Measurement unit\":\"100000015\",\"Pendants Type\":\"SOLITAIRE\",\"Package size - length (cm)\":\"14\",\"Fine or Fashion\":\"Fashion\",\"Color\":\"18K Gold Color\",\"Standard\":\"EU Environmental Standards\",\"Material\":\"Brass and Zircon,cubic zirconia\",\"CN\":\"Zhejiang\",\"Gender\":\"Unisex\",\"Item Type\":\"PENDANTS\",\"Model Number\":\"47397-D-6-OK\",\"Metals Type\":\"None\",\"Hign-concerned Chemical\":\"None\",\"Brand Name\":\"Rosediy\",\"each pack\":\"4\",\"Package size - width (cm)\":\"7\",\"Setting Material\":\"Zircon\",\"Package weight\":\"0.030\",\"Style\":\"TRENDY\",\"Package size - height (cm)\":\"3\",\"Sold in\":\"sell_by_lot\"}\nProduct Price: 4.2 USD\nProduct Category: Jewelry & Accessories -> Fashion Jewelry -> Pendants\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 3,
+        "task_id": 2,
+        "code": "7116200500",
+        "status": "verified",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "pendants",
+            "citation": "Item Type: PENDANTS"
+          },
+          "material": {
+            "value": "brass and zircon,cubic zirconia",
+            "citation": "Material: Brass and Zircon,cubic zirconia"
+          },
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='brass and zircon,cubic zirconia'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ],
+        "review_flags": [
+          "711620_fine_fashion_not_distinguished"
+        ]
+      }
+    },
+    {
+      "reason": "missing metal and Fine/Fashion",
+      "row": {
+        "product_name": "Humor Comedy Movies Character Enamel Pins Brooch Cartoon Red Eared Animals Badge Backpack Lapel Pin Accessories Gift for Friends",
+        "product_attributes": {
+          "Brand Name": "NoEnName_Null",
+          "Origin": "Mainland China",
+          "each pack": "1",
+          "Measurement unit": "100000015",
+          "Occasion": "April Fool's Day,Back to School,Birthday Party,Children's Day,Chinese New Year,Christening & Baptism,Christmas,Earth Day,Easter,Father's Day,Gender Reveal,Graduation,Grand Event,Halloween,House Moving,Mother's Day,New Year,Retirement,St Patrick's Day,Teachers' Day,Thanksgiving,Valentine's Day,Wedding,Wedding & Engagement,anniversary,party",
+          "Pattern Type": "cartoon animal",
+          "Electronic": "No",
+          "is_customized": "No",
+          "Material": "Alloy",
+          "CN": "Zhejiang",
+          "Recommend Age": "0-3Y,14+y,18+,3-6Y,6-12Y",
+          "Sold in": "sell_by_piece",
+          "Hign-concerned Chemical": "None"
+        },
+        "price": 18.296,
+        "currency_code": "CNY",
+        "cate_lv1_desc": "Home & Garden",
+        "cate_lv1_desc_cn": "家居用品",
+        "cate_lv2_desc": "Festive & Party Supplies",
+        "cate_lv2_desc_cn": "节庆派对用品",
+        "cate_lv3_desc": "Event & Party",
+        "cate_lv3_desc_cn": "聚会派对用品",
+        "cate_lv4_desc": "Party Favors",
+        "cate_lv4_desc_cn": "小礼品（派对上赠给客人的）",
+        "cate_lv5_desc": "Party Favors",
+        "cate_lv5_desc_cn": "小礼品（派对上赠给客人的）",
+        "hs_code": "7117199000",
+        "task_id": 53,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: Humor Comedy Movies Character Enamel Pins Brooch Cartoon Red Eared Animals Badge Backpack Lapel Pin Accessories Gift for Friends\nProduct Attributes: {\"Brand Name\":\"NoEnName_Null\",\"Origin\":\"Mainland China\",\"each pack\":\"1\",\"Measurement unit\":\"100000015\",\"Occasion\":\"April Fool's Day,Back to School,Birthday Party,Children's Day,Chinese New Year,Christening & Baptism,Christmas,Earth Day,Easter,Father's Day,Gender Reveal,Graduation,Grand Event,Halloween,House Moving,Mother's Day,New Year,Retirement,St Patrick's Day,Teachers' Day,Thanksgiving,Valentine's Day,Wedding,Wedding & Engagement,anniversary,party\",\"Pattern Type\":\"cartoon animal\",\"Electronic\":\"No\",\"is_customized\":\"No\",\"Material\":\"Alloy\",\"CN\":\"Zhejiang\",\"Recommend Age\":\"0-3Y,14+y,18+,3-6Y,6-12Y\",\"Sold in\":\"sell_by_piece\",\"Hign-concerned Chemical\":\"None\"}\nProduct Price: 18.296 CNY\nProduct Category: Home & Garden -> Festive & Party Supplies -> Event & Party\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 54,
+        "task_id": 53,
+        "code": "7117199000",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": null,
+          "material": {
+            "value": "alloy",
+            "citation": "Material: Alloy"
+          },
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": null,
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "missing",
+            "detail": "metals_type is unknown"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          }
+        ],
+        "review_flags": []
+      }
+    },
+    {
+      "reason": "missing material",
+      "row": {
+        "product_name": "Fashion Picture Customization Necklace Stainless Steel Craft Carving Customization Jewelry Gift Dropshipping",
+        "product_attributes": {
+          "Brand Name": "V Attract",
+          "Origin": "Mainland China",
+          "Shape\\pattern": "Round",
+          "each pack": "1",
+          "Package size - width (cm)": "5",
+          "Measurement unit": "100000015",
+          "Package size - length (cm)": "5",
+          "Fine or Fashion": "Fashion",
+          "Package weight": "0.010",
+          "Package size - height (cm)": "3",
+          "Sold in": "sell_by_piece",
+          "Metals Type": "Stainless Steel"
+        },
+        "price": 13.03,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Jewelry & Accessories",
+        "cate_lv1_desc_cn": "珠宝饰品及配件",
+        "cate_lv2_desc": "Customized Jewelry",
+        "cate_lv2_desc_cn": "定制珠宝饰品",
+        "cate_lv3_desc": "Other Customized Jewelry",
+        "cate_lv3_desc_cn": "其它定制",
+        "cate_lv4_desc": "Other Customized Jewelry",
+        "cate_lv4_desc_cn": "其它定制",
+        "cate_lv5_desc": "Other Customized Jewelry",
+        "cate_lv5_desc_cn": "其它定制",
+        "hs_code": "7117199000",
+        "task_id": 248,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: Fashion Picture Customization Necklace Stainless Steel Craft Carving Customization Jewelry Gift Dropshipping\nProduct Attributes: {\"Brand Name\":\"V Attract\",\"Origin\":\"Mainland China\",\"Shape\\\\pattern\":\"Round\",\"each pack\":\"1\",\"Package size - width (cm)\":\"5\",\"Measurement unit\":\"100000015\",\"Package size - length (cm)\":\"5\",\"Fine or Fashion\":\"Fashion\",\"Package weight\":\"0.010\",\"Package size - height (cm)\":\"3\",\"Sold in\":\"sell_by_piece\",\"Metals Type\":\"Stainless Steel\"}\nProduct Price: 13.03 USD\nProduct Category: Jewelry & Accessories -> Customized Jewelry -> Other Customized Jewelry\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 249,
+        "task_id": 248,
+        "code": "7117199000",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": null,
+          "material": null,
+          "material_percentage": null,
+          "metals_type": {
+            "value": "stainless steel",
+            "citation": "Metals Type: Stainless Steel"
+          },
+          "fine_or_fashion": {
+            "value": "fashion",
+            "citation": "Fine or Fashion: Fashion"
+          },
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='stainless steel'"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ],
+        "review_flags": []
+      }
+    },
+    {
+      "reason": "missing material, metal, and Fine/Fashion",
+      "row": {
+        "product_name": "Female belts high-end luxury woman belt Heart Versatile Decoration Goth accessories Y2k belt Punk Waist Chain with Jeans Dress",
+        "product_attributes": {
+          "Brand Name": "NoEnName_Null",
+          "Origin": "Mainland China",
+          "Department Name": "Adult",
+          "each pack": "1",
+          "Measurement unit": "100000015",
+          "Belts Material": "Metal",
+          "Belt Width": "2.5",
+          "Style": "Fashion",
+          "Gender": "Women",
+          "CN": "Guangdong",
+          "Item Type": "Belts",
+          "Sold in": "sell_by_piece",
+          "Hign-concerned Chemical": "None"
+        },
+        "price": 8.77,
+        "currency_code": "USD",
+        "cate_lv1_desc": "Apparel Accessories",
+        "cate_lv1_desc_cn": "服饰配饰（男/女/儿童配件，婴儿配饰发到婴儿服装）",
+        "cate_lv2_desc": "Belts",
+        "cate_lv2_desc_cn": "腰带/皮带",
+        "cate_lv3_desc": "Belts",
+        "cate_lv3_desc_cn": "腰带/皮带",
+        "cate_lv4_desc": "Belts",
+        "cate_lv4_desc_cn": "腰带/皮带",
+        "cate_lv5_desc": "Belts",
+        "cate_lv5_desc_cn": "腰带/皮带",
+        "hs_code": "7117199000",
+        "task_id": 264,
+        "question": "\nGiven product information, you are required to classify the following product according to US HSCode standards and output a 10-digit HSCode.\n\nYou may query the US Customs Rulings website (https://rulings.cbp.gov/home) and the eWTP Code Classification Collection (https://www.ewtp.com/web/smart/hscode?topTab=InternationalClassify&subTab=InternationalClassifyCodeQuery) to obtain HSCode related information.\n\n## Product Information\nProduct Title: Female belts high-end luxury woman belt Heart Versatile Decoration Goth accessories Y2k belt Punk Waist Chain with Jeans Dress\nProduct Attributes: {\"Brand Name\":\"NoEnName_Null\",\"Origin\":\"Mainland China\",\"Department Name\":\"Adult\",\"each pack\":\"1\",\"Measurement unit\":\"100000015\",\"Belts Material\":\"Metal\",\"Belt Width\":\"2.5\",\"Style\":\"Fashion\",\"Gender\":\"Women\",\"CN\":\"Guangdong\",\"Item Type\":\"Belts\",\"Sold in\":\"sell_by_piece\",\"Hign-concerned Chemical\":\"None\"}\nProduct Price: 8.77 USD\nProduct Category: Apparel Accessories -> Belts -> Belts\n\n## Output Format Requirements\n- The final HSCode must be a complete 10-digit code\n- Use LaTeX format: `\\boxed{}`\n- Provide complete classification path and decision rationale\n"
+      },
+      "baseline": {
+        "source_line": 265,
+        "task_id": 264,
+        "code": "7117199000",
+        "status": "abstain_missing_facts",
+        "normalized_attributes": {
+          "product_type": {
+            "value": "belts",
+            "citation": "Item Type: Belts"
+          },
+          "material": null,
+          "material_percentage": null,
+          "metals_type": null,
+          "fine_or_fashion": null,
+          "pearl_type": null
+        },
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "missing",
+            "detail": "metals_type is unknown"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ],
+        "review_flags": []
+      }
+    }
+  ]
+}
