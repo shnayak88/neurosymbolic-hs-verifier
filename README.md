@@ -77,6 +77,39 @@ the current rules cannot produce a rule conflict, and 711610 does not check
 material percentage; those policy gaps require separate calibration. Traces
 record rule outcomes and values, while citations are in normalized attributes.
 
+### Chapter 71 local extraction
+
+Start a local Ollama server with `qwen3:14b` available, then run:
+
+```sh
+.venv/bin/python -m scripts.ch71_extract --mode record
+.venv/bin/python -m scripts.ch71_extract --mode replay
+```
+
+The default endpoint is `http://localhost:11434/v1`; `LLM_BASE_URL` and
+`LLM_MODEL` override the endpoint and model. Only loopback endpoints are
+accepted. Replay is the default and does not call the provider. The script
+processes exactly the 18 calibration rows, checks each recorded response against
+its replay, and writes `artifacts/ch71_calibration_18_extracted.json` only after
+all rows succeed. A failed run can leave previously validated cache entries in
+`data/cache/`; recording again calls the provider for each row.
+To resume a failed recording without repeating valid cached requests, use
+`--mode record --resume`; each reused result is validated again.
+To audit an incomplete prefix without contacting the provider, use
+`--mode replay --first N`. Partial outputs use a separate filename and are
+labeled incomplete.
+
+The request includes the model, endpoint, schema, prompt and product facts in the
+documented cache key. It excludes the HS code, baseline and original question.
+Responses must pass the Pydantic schema and verbatim citation checks before
+caching and again during replay. The checks conservatively require explicit
+pearl-origin phrases and material percentages next to the named material, and
+read Fine/Fashion only from its attribute. Invalid responses fail explicitly.
+Verbatim grounding does not establish semantic correctness or resolve
+contradictory claims; inspect citations and the output before treating them as
+human-reviewed facts. The decision-change flag compares complete decisions,
+including traces; the separate status-change flag compares statuses only.
+
 Download `ATH-MaaS/HSCodeComp` and inspect a chapter summary with:
 
 ```sh
