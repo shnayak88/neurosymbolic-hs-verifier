@@ -1,0 +1,13 @@
+{
+  "version": "ch71-frozen-v1",
+  "model": "qwen3:14b",
+  "model_digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+  "ollama_version": "0.40.25",
+  "base_url": "http://localhost:11434/v1",
+  "context_length": 32768,
+  "temperature": 0,
+  "seed": 42,
+  "top_p": 1.0,
+  "max_tokens": 1024,
+  "reasoning_effort": "none"
+}

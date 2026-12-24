@@ -1,0 +1,1428 @@
+{
+  "source_sha256": "e3a5ff547fddc61e382374ed72fae6dee74b0c4c1128e489844c98ac3ff930fa",
+  "rules_sha256": "ff02a07c6a3ed18ee15509ad510f32855ebfa675bd56a17775a5252138a89ec4",
+  "model": "qwen3:14b",
+  "base_url": "http://localhost:11434/v1",
+  "total": 18,
+  "expected_total": 18,
+  "complete": true,
+  "rows": [
+    {
+      "task_id": 1,
+      "hs_code": "7116102500",
+      "baseline_decision": {
+        "code": "7116102500",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "missing",
+            "detail": "pearl_type is unknown"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7116102500",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "missing",
+            "detail": "pearl_type is unknown"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "PENDANTS",
+          "citation": "PENDANTS"
+        },
+        "material": {
+          "value": "Pearl",
+          "citation": "Pearl"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Copper",
+          "citation": "Copper"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v1",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 233,
+      "hs_code": "7116101000",
+      "baseline_decision": {
+        "code": "7116101000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "missing",
+            "detail": "pearl_type is unknown"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7116101000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "missing",
+            "detail": "pearl_type is unknown"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "beads"
+        },
+        "material": {
+          "value": "Pearl",
+          "citation": "Pearl"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v1",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 261,
+      "hs_code": "7116101000",
+      "baseline_decision": {
+        "code": "7116101000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='natural pearl'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "pass",
+            "detail": "pearl_type='natural'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "pass",
+            "detail": "material='natural pearl'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "pass",
+            "detail": "material='natural pearl'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7116101000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "pearl_articles_origin_required",
+            "outcome": "pass",
+            "detail": "pearl_type='natural'"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_imitation_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "pearl_articles_exclude_simulated_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": {
+          "value": "natural",
+          "citation": "Natural Pearl"
+        }
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v1",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": true,
+      "status_changed": false
+    },
+    {
+      "task_id": 269,
+      "hs_code": "7101223000",
+      "baseline_decision": {
+        "code": "7101223000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7101223000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='pearl'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "beads"
+        },
+        "material": {
+          "value": "Pearl",
+          "citation": "Pearl"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": {
+          "value": "cultured",
+          "citation": "Cultured Pearls"
+        }
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v5",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 8,
+      "hs_code": "7103991000",
+      "baseline_decision": {
+        "code": "7103991000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='stone'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7103991000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='stone'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "beads"
+        },
+        "material": {
+          "value": "Stone",
+          "citation": "Stone"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 70,
+      "hs_code": "7103991000",
+      "baseline_decision": {
+        "code": "7103991000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7103991000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fine",
+          "citation": "Fine"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 236,
+      "hs_code": "7103991000",
+      "baseline_decision": {
+        "code": "7103991000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='red rhodonite'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7103991000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='red rhodonite'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": null,
+        "material": {
+          "value": "Red Rhodonite",
+          "citation": "Red Rhodonite"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 249,
+      "hs_code": "7104991000",
+      "baseline_decision": {
+        "code": "7104991000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='white corundum'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7104991000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='white corundum'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "jewelry findings"
+        },
+        "material": {
+          "value": "White corundum",
+          "citation": "White corundum"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 42,
+      "hs_code": "7113111000",
+      "baseline_decision": {
+        "code": "7113111000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7113111000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "NECKLACES",
+          "citation": "NECKLACES"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Silver",
+          "citation": "Silver"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 58,
+      "hs_code": "7113115000",
+      "baseline_decision": {
+        "code": "7113115000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='metal'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7113115000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='metal'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "jewelry findings",
+          "citation": "jewelry findings"
+        },
+        "material": {
+          "value": "Metal",
+          "citation": "Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Silver",
+          "citation": "Silver"
+        },
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 238,
+      "hs_code": "7113195025",
+      "baseline_decision": {
+        "code": "7113195025",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='moissanite'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='rose gold'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7113195025",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='moissanite'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='rose gold'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Customized Rings",
+          "citation": "Customized Rings"
+        },
+        "material": {
+          "value": "Moissanite",
+          "citation": "Moissanite"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Rose Gold",
+          "citation": "Rose Gold"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v4",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 247,
+      "hs_code": "7113115000",
+      "baseline_decision": {
+        "code": "7113115000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='metal'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7113115000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='metal'"
+          },
+          {
+            "rule_id": "precious_jewelry_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='silver'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "CHARMS",
+          "citation": "Item Type\": \"CHARMS"
+        },
+        "material": {
+          "value": "Metal",
+          "citation": "Material\": \"Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Silver",
+          "citation": "Metals Type\": \"Silver"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fine or Fashion\": \"Fashion"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v4",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 234,
+      "hs_code": "7116200500",
+      "baseline_decision": {
+        "code": "7116200500",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7116200500",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Rings",
+          "citation": "Rings"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fine",
+          "citation": "Fine"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v6",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": "missing_overall_material_abstain"
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 253,
+      "hs_code": "7116200500",
+      "baseline_decision": {
+        "code": "7116200500",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7116200500",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Bracelets",
+          "citation": "Bracelets"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fine",
+          "citation": "Fine"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v6",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": "missing_overall_material_abstain"
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 2,
+      "hs_code": "7116200500",
+      "baseline_decision": {
+        "code": "7116200500",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='brass and zircon,cubic zirconia'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7116200500",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='brass and zircon,cubic zirconia'"
+          },
+          {
+            "rule_id": "pearl_or_stone_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "PENDANTS",
+          "citation": "PENDANTS"
+        },
+        "material": {
+          "value": "Brass and Zircon,cubic zirconia",
+          "citation": "Brass and Zircon,cubic zirconia"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v5",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 53,
+      "hs_code": "7117199000",
+      "baseline_decision": {
+        "code": "7117199000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "missing",
+            "detail": "metals_type is unknown"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7117199000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "missing",
+            "detail": "metals_type is unknown"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "pass",
+            "detail": "material='alloy'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Brooch",
+          "citation": "Brooch"
+        },
+        "material": {
+          "value": "Alloy",
+          "citation": "Alloy"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v5",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    },
+    {
+      "task_id": 248,
+      "hs_code": "7117199000",
+      "baseline_decision": {
+        "code": "7117199000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='stainless steel'"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7117199000",
+        "status": "verified",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "pass",
+            "detail": "material='stainless steel'"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "pass",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "pass",
+            "detail": "metals_type='stainless steel'"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "pass",
+            "detail": "material='stainless steel'"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "pass",
+            "detail": "material='stainless steel'"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "pass",
+            "detail": "material='stainless steel'"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Necklace",
+          "citation": "Necklace"
+        },
+        "material": {
+          "value": "Stainless Steel",
+          "citation": "Stainless Steel"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Stainless Steel",
+          "citation": "Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v5",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": null
+      },
+      "decision_changed": true,
+      "status_changed": true
+    },
+    {
+      "task_id": 264,
+      "hs_code": "7117199000",
+      "baseline_decision": {
+        "code": "7117199000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "missing",
+            "detail": "metals_type is unknown"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ]
+      },
+      "llm_decision": {
+        "code": "7117199000",
+        "status": "abstain_missing_facts",
+        "trace": [
+          {
+            "rule_id": "hierarchy",
+            "outcome": "pass",
+            "detail": "Valid 10-digit path"
+          },
+          {
+            "rule_id": "chapter_71_material_required",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_jewelry_context_required",
+            "outcome": "missing",
+            "detail": "At least one required: metals_type, fine_or_fashion"
+          },
+          {
+            "rule_id": "imitation_base_metal_required",
+            "outcome": "missing",
+            "detail": "metals_type is unknown"
+          },
+          {
+            "rule_id": "imitation_ambiguous_pearl_origin",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_natural_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          },
+          {
+            "rule_id": "imitation_excludes_cultured_pearl",
+            "outcome": "missing",
+            "detail": "material is unknown"
+          }
+        ]
+      },
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Belts",
+          "citation": "Belts"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v5",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": null
+      },
+      "decision_changed": false,
+      "status_changed": false
+    }
+  ]
+}

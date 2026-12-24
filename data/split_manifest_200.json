@@ -1,0 +1,3664 @@
+{
+  "version": "hscodecomp-split-v1",
+  "config": {
+    "input": "data/raw/hscodecomp.jsonl",
+    "seed": 42,
+    "python_version": "3.15.3",
+    "sampler_sha256": "e8966826ec67a87d17527e988d439ba7e45d9d4d7146a7bb5be850050c9aebea",
+    "difficulty_targets": {
+      "easy": 30,
+      "medium": 40,
+      "hard": 30
+    },
+    "score_weights": {
+      "missing_material": 2,
+      "missing_metals_type": 1,
+      "composite_material": 1,
+      "composite_metals_type": 1,
+      "pearl_title_material_mismatch": 2,
+      "metal_title_attribute_mismatch": 2,
+      "schema_key_quirk": 1,
+      "complex_heading": 1
+    },
+    "stratum_thresholds": {
+      "easy_max": 1,
+      "medium_max": 3
+    },
+    "pinned_task_ids": [],
+    "holdout_sampling": "largest-remainder heading-proportional sample after difficulty removal"
+  },
+  "input": {
+    "sha256": "e3a5ff547fddc61e382374ed72fae6dee74b0c4c1128e489844c98ac3ff930fa",
+    "total_lines": 632,
+    "valid_rows": 632,
+    "quarantined_count": 0,
+    "quarantined": [],
+    "strata": {
+      "easy": 52,
+      "medium": 347,
+      "hard": 233
+    },
+    "headings": {
+      "3303": 1,
+      "3304": 5,
+      "3305": 2,
+      "3306": 1,
+      "3307": 1,
+      "3916": 2,
+      "3917": 2,
+      "3919": 2,
+      "3920": 2,
+      "3923": 2,
+      "3924": 4,
+      "3925": 1,
+      "3926": 40,
+      "4201": 2,
+      "4202": 18,
+      "4203": 5,
+      "4421": 4,
+      "4901": 4,
+      "4908": 1,
+      "4911": 13,
+      "5804": 4,
+      "5810": 2,
+      "6103": 2,
+      "6104": 7,
+      "6108": 2,
+      "6109": 7,
+      "6110": 1,
+      "6113": 1,
+      "6114": 2,
+      "6115": 2,
+      "6203": 4,
+      "6204": 9,
+      "6207": 1,
+      "6208": 1,
+      "6209": 1,
+      "6211": 15,
+      "6212": 2,
+      "6215": 1,
+      "6301": 2,
+      "6302": 4,
+      "6306": 1,
+      "6307": 13,
+      "6402": 18,
+      "6403": 8,
+      "6404": 11,
+      "6405": 1,
+      "6406": 3,
+      "6505": 3,
+      "6507": 1,
+      "6701": 1,
+      "6702": 12,
+      "6704": 30,
+      "7009": 1,
+      "7013": 2,
+      "7018": 8,
+      "7020": 2,
+      "7101": 1,
+      "7103": 3,
+      "7104": 1,
+      "7113": 16,
+      "7116": 23,
+      "7117": 37,
+      "7318": 2,
+      "7323": 1,
+      "7326": 6,
+      "7412": 1,
+      "7415": 3,
+      "7419": 3,
+      "7907": 3,
+      "8201": 1,
+      "8204": 1,
+      "8205": 9,
+      "8207": 4,
+      "8208": 1,
+      "8210": 1,
+      "8211": 7,
+      "8301": 2,
+      "8306": 4,
+      "8307": 2,
+      "8308": 5,
+      "8310": 1,
+      "8414": 2,
+      "8421": 4,
+      "8423": 1,
+      "8424": 2,
+      "8431": 2,
+      "8433": 1,
+      "8443": 2,
+      "8467": 2,
+      "8479": 1,
+      "8483": 5,
+      "8487": 1,
+      "8503": 1,
+      "8504": 7,
+      "8505": 1,
+      "8507": 4,
+      "8508": 1,
+      "8509": 3,
+      "8510": 1,
+      "8512": 1,
+      "8517": 3,
+      "8518": 6,
+      "8522": 1,
+      "8524": 1,
+      "8525": 1,
+      "8526": 1,
+      "8527": 1,
+      "8536": 8,
+      "8537": 3,
+      "8540": 1,
+      "8541": 1,
+      "8542": 4,
+      "8543": 6,
+      "8544": 3,
+      "8545": 1,
+      "8708": 1,
+      "8711": 1,
+      "8714": 3,
+      "9002": 1,
+      "9004": 2,
+      "9006": 1,
+      "9011": 1,
+      "9014": 1,
+      "9015": 3,
+      "9017": 2,
+      "9018": 2,
+      "9019": 1,
+      "9021": 2,
+      "9025": 2,
+      "9026": 1,
+      "9027": 2,
+      "9030": 2,
+      "9031": 2,
+      "9032": 1,
+      "9108": 1,
+      "9111": 6,
+      "9113": 6,
+      "9114": 5,
+      "9401": 1,
+      "9403": 2,
+      "9404": 1,
+      "9405": 9,
+      "9406": 1,
+      "9503": 22,
+      "9504": 11,
+      "9505": 7,
+      "9506": 2,
+      "9507": 4,
+      "9603": 3,
+      "9613": 1,
+      "9615": 1
+    }
+  },
+  "holdout_population": {
+    "rows": 532,
+    "headings": {
+      "3303": 1,
+      "3304": 5,
+      "3305": 2,
+      "3306": 1,
+      "3307": 1,
+      "3916": 2,
+      "3917": 1,
+      "3919": 1,
+      "3920": 2,
+      "3923": 2,
+      "3924": 3,
+      "3925": 1,
+      "3926": 33,
+      "4201": 1,
+      "4202": 16,
+      "4203": 4,
+      "4421": 4,
+      "4901": 3,
+      "4908": 1,
+      "4911": 12,
+      "5804": 4,
+      "5810": 2,
+      "6103": 2,
+      "6104": 6,
+      "6108": 2,
+      "6109": 7,
+      "6110": 1,
+      "6113": 1,
+      "6114": 2,
+      "6115": 2,
+      "6203": 3,
+      "6204": 9,
+      "6208": 1,
+      "6211": 13,
+      "6212": 1,
+      "6215": 1,
+      "6301": 2,
+      "6302": 3,
+      "6306": 1,
+      "6307": 11,
+      "6402": 16,
+      "6403": 5,
+      "6404": 10,
+      "6405": 1,
+      "6406": 2,
+      "6505": 2,
+      "6701": 1,
+      "6702": 8,
+      "6704": 26,
+      "7009": 1,
+      "7013": 1,
+      "7018": 7,
+      "7020": 2,
+      "7101": 1,
+      "7103": 2,
+      "7104": 1,
+      "7113": 12,
+      "7116": 22,
+      "7117": 31,
+      "7318": 2,
+      "7323": 1,
+      "7326": 4,
+      "7415": 2,
+      "7419": 3,
+      "7907": 2,
+      "8201": 1,
+      "8204": 1,
+      "8205": 5,
+      "8207": 4,
+      "8208": 1,
+      "8210": 1,
+      "8211": 4,
+      "8301": 1,
+      "8306": 3,
+      "8307": 1,
+      "8308": 5,
+      "8310": 1,
+      "8414": 2,
+      "8421": 3,
+      "8423": 1,
+      "8424": 2,
+      "8431": 2,
+      "8433": 1,
+      "8443": 2,
+      "8467": 2,
+      "8479": 1,
+      "8483": 5,
+      "8487": 1,
+      "8503": 1,
+      "8504": 6,
+      "8505": 1,
+      "8507": 3,
+      "8508": 1,
+      "8509": 3,
+      "8510": 1,
+      "8512": 1,
+      "8517": 2,
+      "8518": 6,
+      "8522": 1,
+      "8524": 1,
+      "8525": 1,
+      "8526": 1,
+      "8536": 8,
+      "8537": 2,
+      "8540": 1,
+      "8541": 1,
+      "8542": 4,
+      "8543": 5,
+      "8544": 3,
+      "8545": 1,
+      "8708": 1,
+      "8711": 1,
+      "8714": 2,
+      "9004": 2,
+      "9006": 1,
+      "9011": 1,
+      "9014": 1,
+      "9015": 2,
+      "9017": 1,
+      "9018": 2,
+      "9019": 1,
+      "9021": 2,
+      "9025": 1,
+      "9027": 2,
+      "9030": 2,
+      "9031": 1,
+      "9032": 1,
+      "9108": 1,
+      "9111": 5,
+      "9113": 6,
+      "9114": 4,
+      "9403": 1,
+      "9404": 1,
+      "9405": 9,
+      "9406": 1,
+      "9503": 18,
+      "9504": 9,
+      "9505": 6,
+      "9506": 2,
+      "9507": 3,
+      "9603": 2,
+      "9613": 1
+    },
+    "heading_allocation": {
+      "3303": 0,
+      "3304": 1,
+      "3305": 1,
+      "3306": 0,
+      "3307": 0,
+      "3916": 1,
+      "3917": 0,
+      "3919": 0,
+      "3920": 1,
+      "3923": 1,
+      "3924": 1,
+      "3925": 0,
+      "3926": 6,
+      "4201": 0,
+      "4202": 3,
+      "4203": 1,
+      "4421": 1,
+      "4901": 1,
+      "4908": 0,
+      "4911": 2,
+      "5804": 1,
+      "5810": 1,
+      "6103": 1,
+      "6104": 1,
+      "6108": 1,
+      "6109": 1,
+      "6110": 0,
+      "6113": 0,
+      "6114": 1,
+      "6115": 1,
+      "6203": 1,
+      "6204": 2,
+      "6208": 0,
+      "6211": 3,
+      "6212": 0,
+      "6215": 0,
+      "6301": 1,
+      "6302": 1,
+      "6306": 0,
+      "6307": 2,
+      "6402": 3,
+      "6403": 1,
+      "6404": 2,
+      "6405": 0,
+      "6406": 1,
+      "6505": 1,
+      "6701": 0,
+      "6702": 2,
+      "6704": 5,
+      "7009": 0,
+      "7013": 0,
+      "7018": 1,
+      "7020": 1,
+      "7101": 0,
+      "7103": 1,
+      "7104": 0,
+      "7113": 2,
+      "7116": 4,
+      "7117": 6,
+      "7318": 1,
+      "7323": 0,
+      "7326": 1,
+      "7415": 0,
+      "7419": 1,
+      "7907": 0,
+      "8201": 0,
+      "8204": 0,
+      "8205": 1,
+      "8207": 1,
+      "8208": 0,
+      "8210": 0,
+      "8211": 1,
+      "8301": 0,
+      "8306": 1,
+      "8307": 0,
+      "8308": 1,
+      "8310": 0,
+      "8414": 0,
+      "8421": 1,
+      "8423": 0,
+      "8424": 0,
+      "8431": 0,
+      "8433": 0,
+      "8443": 0,
+      "8467": 0,
+      "8479": 0,
+      "8483": 1,
+      "8487": 0,
+      "8503": 0,
+      "8504": 1,
+      "8505": 0,
+      "8507": 1,
+      "8508": 0,
+      "8509": 1,
+      "8510": 0,
+      "8512": 0,
+      "8517": 0,
+      "8518": 1,
+      "8522": 0,
+      "8524": 0,
+      "8525": 0,
+      "8526": 0,
+      "8536": 2,
+      "8537": 0,
+      "8540": 0,
+      "8541": 0,
+      "8542": 1,
+      "8543": 1,
+      "8544": 1,
+      "8545": 0,
+      "8708": 0,
+      "8711": 0,
+      "8714": 0,
+      "9004": 0,
+      "9006": 0,
+      "9011": 0,
+      "9014": 0,
+      "9015": 0,
+      "9017": 0,
+      "9018": 0,
+      "9019": 0,
+      "9021": 0,
+      "9025": 0,
+      "9027": 0,
+      "9030": 0,
+      "9031": 0,
+      "9032": 0,
+      "9108": 0,
+      "9111": 1,
+      "9113": 1,
+      "9114": 1,
+      "9403": 0,
+      "9404": 0,
+      "9405": 2,
+      "9406": 0,
+      "9503": 4,
+      "9504": 2,
+      "9505": 1,
+      "9506": 0,
+      "9507": 1,
+      "9603": 0,
+      "9613": 0
+    },
+    "caveat": "Conditional on the difficulty split; not an unbiased sample of the original traffic, including within headings."
+  },
+  "diff": {
+    "path": "data/split_diff_100.jsonl",
+    "rows": 100,
+    "sha256": "0d4f90ad870fc41da83c63f95ed488b11eb45749ec9f8ee5c7e04cec75cd355e",
+    "strata": {
+      "easy": 30,
+      "medium": 40,
+      "hard": 30
+    },
+    "headings": {
+      "3917": 1,
+      "3919": 1,
+      "3924": 1,
+      "3926": 7,
+      "4201": 1,
+      "4202": 2,
+      "4203": 1,
+      "4901": 1,
+      "4911": 1,
+      "6104": 1,
+      "6203": 1,
+      "6207": 1,
+      "6209": 1,
+      "6211": 2,
+      "6212": 1,
+      "6302": 1,
+      "6307": 2,
+      "6402": 2,
+      "6403": 3,
+      "6404": 1,
+      "6406": 1,
+      "6505": 1,
+      "6507": 1,
+      "6702": 4,
+      "6704": 4,
+      "7013": 1,
+      "7018": 1,
+      "7103": 1,
+      "7113": 4,
+      "7116": 1,
+      "7117": 6,
+      "7326": 2,
+      "7412": 1,
+      "7415": 1,
+      "7907": 1,
+      "8205": 4,
+      "8211": 3,
+      "8301": 1,
+      "8306": 1,
+      "8307": 1,
+      "8421": 1,
+      "8504": 1,
+      "8507": 1,
+      "8517": 1,
+      "8527": 1,
+      "8537": 1,
+      "8543": 1,
+      "8714": 1,
+      "9002": 1,
+      "9015": 1,
+      "9017": 1,
+      "9025": 1,
+      "9026": 1,
+      "9031": 1,
+      "9111": 1,
+      "9114": 1,
+      "9401": 1,
+      "9403": 1,
+      "9503": 4,
+      "9504": 2,
+      "9505": 1,
+      "9507": 1,
+      "9603": 1,
+      "9615": 1
+    },
+    "selection": [
+      {
+        "task_id": 6,
+        "source_line": 7,
+        "heading": "7117",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "composite_material",
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 21,
+        "source_line": 22,
+        "heading": "8507",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 24,
+        "source_line": 25,
+        "heading": "8504",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 32,
+        "source_line": 33,
+        "heading": "8543",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 40,
+        "source_line": 41,
+        "heading": "7113",
+        "score": 5,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "pearl_title_material_mismatch",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 41,
+        "source_line": 42,
+        "heading": "7113",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 46,
+        "source_line": 47,
+        "heading": "8517",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 53,
+        "source_line": 54,
+        "heading": "7117",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 73,
+        "source_line": 74,
+        "heading": "6702",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 80,
+        "source_line": 81,
+        "heading": "9017",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_material",
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 89,
+        "source_line": 90,
+        "heading": "8205",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 91,
+        "source_line": 92,
+        "heading": "8211",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 101,
+        "source_line": 102,
+        "heading": "9114",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 103,
+        "source_line": 104,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 106,
+        "source_line": 107,
+        "heading": "6104",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 107,
+        "source_line": 108,
+        "heading": "9031",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 121,
+        "source_line": 122,
+        "heading": "6403",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 124,
+        "source_line": 125,
+        "heading": "6403",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 126,
+        "source_line": 127,
+        "heading": "6402",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 129,
+        "source_line": 130,
+        "heading": "9503",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 136,
+        "source_line": 137,
+        "heading": "7415",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 147,
+        "source_line": 148,
+        "heading": "6704",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 149,
+        "source_line": 150,
+        "heading": "6702",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_metals_type",
+          "pearl_title_material_mismatch",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 154,
+        "source_line": 155,
+        "heading": "9504",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 155,
+        "source_line": 156,
+        "heading": "7018",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 157,
+        "source_line": 158,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 159,
+        "source_line": 160,
+        "heading": "6211",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 165,
+        "source_line": 166,
+        "heading": "9503",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 168,
+        "source_line": 169,
+        "heading": "9503",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 186,
+        "source_line": 187,
+        "heading": "6307",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 190,
+        "source_line": 191,
+        "heading": "4202",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 195,
+        "source_line": 196,
+        "heading": "9603",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 208,
+        "source_line": 209,
+        "heading": "9025",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 214,
+        "source_line": 215,
+        "heading": "6704",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 218,
+        "source_line": 219,
+        "heading": "6702",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 219,
+        "source_line": 220,
+        "heading": "6702",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 225,
+        "source_line": 226,
+        "heading": "9403",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 229,
+        "source_line": 230,
+        "heading": "7326",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "composite_material"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 230,
+        "source_line": 231,
+        "heading": "6505",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 234,
+        "source_line": 235,
+        "heading": "7116",
+        "score": 5,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 236,
+        "source_line": 237,
+        "heading": "7103",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 243,
+        "source_line": 244,
+        "heading": "7113",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 251,
+        "source_line": 252,
+        "heading": "7117",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 252,
+        "source_line": 253,
+        "heading": "7117",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "complex_heading"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 256,
+        "source_line": 257,
+        "heading": "7117",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "complex_heading"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 263,
+        "source_line": 264,
+        "heading": "7113",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 270,
+        "source_line": 271,
+        "heading": "7117",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 275,
+        "source_line": 276,
+        "heading": "8527",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 295,
+        "source_line": 296,
+        "heading": "8537",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 312,
+        "source_line": 313,
+        "heading": "6704",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 321,
+        "source_line": 322,
+        "heading": "6704",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 331,
+        "source_line": 332,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 334,
+        "source_line": 335,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 337,
+        "source_line": 338,
+        "heading": "3924",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 344,
+        "source_line": 345,
+        "heading": "3917",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 346,
+        "source_line": 347,
+        "heading": "3919",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 347,
+        "source_line": 348,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 351,
+        "source_line": 352,
+        "heading": "3926",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 357,
+        "source_line": 358,
+        "heading": "3926",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 358,
+        "source_line": 359,
+        "heading": "9504",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 365,
+        "source_line": 366,
+        "heading": "9507",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 376,
+        "source_line": 377,
+        "heading": "9505",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 384,
+        "source_line": 385,
+        "heading": "9503",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 388,
+        "source_line": 389,
+        "heading": "6403",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 405,
+        "source_line": 406,
+        "heading": "6404",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 407,
+        "source_line": 408,
+        "heading": "6406",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 413,
+        "source_line": 414,
+        "heading": "6402",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 420,
+        "source_line": 421,
+        "heading": "6207",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 421,
+        "source_line": 422,
+        "heading": "6212",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 428,
+        "source_line": 429,
+        "heading": "6203",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 433,
+        "source_line": 434,
+        "heading": "6209",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 436,
+        "source_line": 437,
+        "heading": "6211",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 438,
+        "source_line": 439,
+        "heading": "9026",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 441,
+        "source_line": 442,
+        "heading": "9015",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 451,
+        "source_line": 452,
+        "heading": "9002",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 456,
+        "source_line": 457,
+        "heading": "8211",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 458,
+        "source_line": 459,
+        "heading": "8205",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 459,
+        "source_line": 460,
+        "heading": "8205",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 466,
+        "source_line": 467,
+        "heading": "8205",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 467,
+        "source_line": 468,
+        "heading": "8211",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 481,
+        "source_line": 482,
+        "heading": "8421",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 493,
+        "source_line": 494,
+        "heading": "9111",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 512,
+        "source_line": 513,
+        "heading": "4202",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 518,
+        "source_line": 519,
+        "heading": "4201",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 521,
+        "source_line": 522,
+        "heading": "4203",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 535,
+        "source_line": 536,
+        "heading": "4911",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 541,
+        "source_line": 542,
+        "heading": "4901",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 550,
+        "source_line": 551,
+        "heading": "6307",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 552,
+        "source_line": 553,
+        "heading": "6302",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 561,
+        "source_line": 562,
+        "heading": "8306",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 565,
+        "source_line": 566,
+        "heading": "8301",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 567,
+        "source_line": 568,
+        "heading": "8307",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 576,
+        "source_line": 577,
+        "heading": "9401",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 591,
+        "source_line": 592,
+        "heading": "7013",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 600,
+        "source_line": 601,
+        "heading": "7412",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "metal_title_attribute_mismatch"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 601,
+        "source_line": 602,
+        "heading": "7326",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 619,
+        "source_line": 620,
+        "heading": "8714",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 624,
+        "source_line": 625,
+        "heading": "7907",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 628,
+        "source_line": 629,
+        "heading": "9615",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 631,
+        "source_line": 632,
+        "heading": "6507",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      }
+    ]
+  },
+  "holdout": {
+    "path": "data/split_holdout_100.jsonl",
+    "rows": 100,
+    "sha256": "289fdc22da8a726949ff18e84848359357c4e5c07cc064434fe845987bbb382d",
+    "strata": {
+      "easy": 4,
+      "medium": 60,
+      "hard": 36
+    },
+    "headings": {
+      "3304": 1,
+      "3305": 1,
+      "3916": 1,
+      "3920": 1,
+      "3923": 1,
+      "3924": 1,
+      "3926": 6,
+      "4202": 3,
+      "4203": 1,
+      "4421": 1,
+      "4901": 1,
+      "4911": 2,
+      "5804": 1,
+      "5810": 1,
+      "6103": 1,
+      "6104": 1,
+      "6108": 1,
+      "6109": 1,
+      "6114": 1,
+      "6115": 1,
+      "6203": 1,
+      "6204": 2,
+      "6211": 3,
+      "6301": 1,
+      "6302": 1,
+      "6307": 2,
+      "6402": 3,
+      "6403": 1,
+      "6404": 2,
+      "6406": 1,
+      "6505": 1,
+      "6702": 2,
+      "6704": 5,
+      "7018": 1,
+      "7020": 1,
+      "7103": 1,
+      "7113": 2,
+      "7116": 4,
+      "7117": 6,
+      "7318": 1,
+      "7326": 1,
+      "7419": 1,
+      "8205": 1,
+      "8207": 1,
+      "8211": 1,
+      "8306": 1,
+      "8308": 1,
+      "8421": 1,
+      "8483": 1,
+      "8504": 1,
+      "8507": 1,
+      "8509": 1,
+      "8518": 1,
+      "8536": 2,
+      "8542": 1,
+      "8543": 1,
+      "8544": 1,
+      "9111": 1,
+      "9113": 1,
+      "9114": 1,
+      "9405": 2,
+      "9503": 4,
+      "9504": 2,
+      "9505": 1,
+      "9507": 1
+    },
+    "selection": [
+      {
+        "task_id": 7,
+        "source_line": 8,
+        "heading": "7116",
+        "score": 5,
+        "stratum": "hard",
+        "signals": [
+          "composite_material",
+          "metal_title_attribute_mismatch",
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 8,
+        "source_line": 9,
+        "heading": "7103",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 12,
+        "source_line": 13,
+        "heading": "7117",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 15,
+        "source_line": 16,
+        "heading": "7117",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "pearl_title_material_mismatch",
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 23,
+        "source_line": 24,
+        "heading": "8507",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 26,
+        "source_line": 27,
+        "heading": "8518",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 30,
+        "source_line": 31,
+        "heading": "8509",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 31,
+        "source_line": 32,
+        "heading": "8543",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 35,
+        "source_line": 36,
+        "heading": "8504",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 36,
+        "source_line": 37,
+        "heading": "8536",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 54,
+        "source_line": 55,
+        "heading": "7116",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 57,
+        "source_line": 58,
+        "heading": "7113",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "composite_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 61,
+        "source_line": 62,
+        "heading": "8536",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 65,
+        "source_line": 66,
+        "heading": "7117",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 88,
+        "source_line": 89,
+        "heading": "8207",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 92,
+        "source_line": 93,
+        "heading": "4202",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 95,
+        "source_line": 96,
+        "heading": "3923",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_material",
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 100,
+        "source_line": 101,
+        "heading": "9113",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 105,
+        "source_line": 106,
+        "heading": "7419",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 109,
+        "source_line": 110,
+        "heading": "6203",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 112,
+        "source_line": 113,
+        "heading": "6109",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 115,
+        "source_line": 116,
+        "heading": "6211",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 133,
+        "source_line": 134,
+        "heading": "9503",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 144,
+        "source_line": 145,
+        "heading": "6704",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 158,
+        "source_line": 159,
+        "heading": "6204",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 164,
+        "source_line": 165,
+        "heading": "8211",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 176,
+        "source_line": 177,
+        "heading": "6204",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 189,
+        "source_line": 190,
+        "heading": "8308",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 201,
+        "source_line": 202,
+        "heading": "9111",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 206,
+        "source_line": 207,
+        "heading": "3920",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 213,
+        "source_line": 214,
+        "heading": "6704",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 215,
+        "source_line": 216,
+        "heading": "6704",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 217,
+        "source_line": 218,
+        "heading": "6307",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 224,
+        "source_line": 225,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 226,
+        "source_line": 227,
+        "heading": "8421",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 227,
+        "source_line": 228,
+        "heading": "7018",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 228,
+        "source_line": 229,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 237,
+        "source_line": 238,
+        "heading": "7117",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 239,
+        "source_line": 240,
+        "heading": "7117",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 254,
+        "source_line": 255,
+        "heading": "7116",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk",
+          "complex_heading"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 255,
+        "source_line": 256,
+        "heading": "7117",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "metal_title_attribute_mismatch",
+          "complex_heading"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 266,
+        "source_line": 267,
+        "heading": "7116",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "complex_heading"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 268,
+        "source_line": 269,
+        "heading": "7113",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 279,
+        "source_line": 280,
+        "heading": "8544",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 296,
+        "source_line": 297,
+        "heading": "8542",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 301,
+        "source_line": 302,
+        "heading": "6702",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 303,
+        "source_line": 304,
+        "heading": "6704",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 313,
+        "source_line": 314,
+        "heading": "6702",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 314,
+        "source_line": 315,
+        "heading": "6704",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 324,
+        "source_line": 325,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 329,
+        "source_line": 330,
+        "heading": "3926",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 342,
+        "source_line": 343,
+        "heading": "3916",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 352,
+        "source_line": 353,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 354,
+        "source_line": 355,
+        "heading": "3924",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 355,
+        "source_line": 356,
+        "heading": "3926",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 360,
+        "source_line": 361,
+        "heading": "9503",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 370,
+        "source_line": 371,
+        "heading": "9503",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 373,
+        "source_line": 374,
+        "heading": "9504",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 375,
+        "source_line": 376,
+        "heading": "9505",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 377,
+        "source_line": 378,
+        "heading": "9507",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 379,
+        "source_line": 380,
+        "heading": "9503",
+        "score": 1,
+        "stratum": "easy",
+        "signals": [
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 386,
+        "source_line": 387,
+        "heading": "9504",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 390,
+        "source_line": 391,
+        "heading": "6402",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 393,
+        "source_line": 394,
+        "heading": "6406",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 395,
+        "source_line": 396,
+        "heading": "6404",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 396,
+        "source_line": 397,
+        "heading": "6402",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 402,
+        "source_line": 403,
+        "heading": "6402",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 404,
+        "source_line": 405,
+        "heading": "6404",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 411,
+        "source_line": 412,
+        "heading": "6403",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 430,
+        "source_line": 431,
+        "heading": "6211",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 435,
+        "source_line": 436,
+        "heading": "6211",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 468,
+        "source_line": 469,
+        "heading": "8205",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 476,
+        "source_line": 477,
+        "heading": "8483",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_material",
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 488,
+        "source_line": 489,
+        "heading": "9114",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 494,
+        "source_line": 495,
+        "heading": "6104",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 495,
+        "source_line": 496,
+        "heading": "6103",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 496,
+        "source_line": 497,
+        "heading": "6108",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 499,
+        "source_line": 500,
+        "heading": "6115",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 503,
+        "source_line": 504,
+        "heading": "6114",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 510,
+        "source_line": 511,
+        "heading": "4202",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 522,
+        "source_line": 523,
+        "heading": "4203",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "composite_material"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 528,
+        "source_line": 529,
+        "heading": "4202",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 537,
+        "source_line": 538,
+        "heading": "4911",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 539,
+        "source_line": 540,
+        "heading": "4901",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_material",
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 543,
+        "source_line": 544,
+        "heading": "4911",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 547,
+        "source_line": 548,
+        "heading": "6302",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 551,
+        "source_line": 552,
+        "heading": "6307",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 557,
+        "source_line": 558,
+        "heading": "6301",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 563,
+        "source_line": 564,
+        "heading": "8306",
+        "score": 3,
+        "stratum": "medium",
+        "signals": [
+          "missing_material",
+          "missing_metals_type"
+        ],
+        "schema_quirks": [],
+        "pinned": false
+      },
+      {
+        "task_id": 572,
+        "source_line": 573,
+        "heading": "9405",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "duplicate_normalized_key",
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 581,
+        "source_line": 582,
+        "heading": "9405",
+        "score": 5,
+        "stratum": "hard",
+        "signals": [
+          "missing_metals_type",
+          "composite_material",
+          "metal_title_attribute_mismatch",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 586,
+        "source_line": 587,
+        "heading": "7020",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 593,
+        "source_line": 594,
+        "heading": "5810",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 594,
+        "source_line": 595,
+        "heading": "5804",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias",
+          "key_format"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 603,
+        "source_line": 604,
+        "heading": "7318",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 604,
+        "source_line": 605,
+        "heading": "7326",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 608,
+        "source_line": 609,
+        "heading": "3304",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 612,
+        "source_line": 613,
+        "heading": "3305",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 616,
+        "source_line": 617,
+        "heading": "4421",
+        "score": 4,
+        "stratum": "hard",
+        "signals": [
+          "missing_material",
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      },
+      {
+        "task_id": 629,
+        "source_line": 630,
+        "heading": "6505",
+        "score": 2,
+        "stratum": "medium",
+        "signals": [
+          "missing_metals_type",
+          "schema_key_quirk"
+        ],
+        "schema_quirks": [
+          "key_alias"
+        ],
+        "pinned": false
+      }
+    ]
+  },
+  "task_id_overlap": 0
+}

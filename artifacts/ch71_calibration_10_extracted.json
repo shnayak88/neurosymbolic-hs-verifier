@@ -102,6 +102,12 @@
         },
         "pearl_type": null
       },
+      "extraction_request_version": "ch71-grounded-extraction-v1",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
       "decision_changed": false,
       "status_changed": false
     },
@@ -197,6 +203,12 @@
         },
         "pearl_type": null
       },
+      "extraction_request_version": "ch71-grounded-extraction-v1",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
       "decision_changed": false,
       "status_changed": false
     },
@@ -286,6 +298,12 @@
           "citation": "Natural Pearl"
         }
       },
+      "extraction_request_version": "ch71-grounded-extraction-v1",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
       "decision_changed": true,
       "status_changed": false
     },
@@ -334,10 +352,7 @@
           "citation": "Pearl"
         },
         "material_percentage": null,
-        "metals_type": {
-          "value": "None,None",
-          "citation": "None,None"
-        },
+        "metals_type": null,
         "fine_or_fashion": {
           "value": "Fashion",
           "citation": "Fashion"
@@ -346,6 +361,12 @@
           "value": "cultured",
           "citation": "Cultured Pearls"
         }
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v5",
+      "inference_settings": {
+        "reasoning_effort": "none",
+        "max_tokens": 1024,
+        "component_material_policy": null
       },
       "decision_changed": false,
       "status_changed": false
@@ -402,6 +423,12 @@
         },
         "pearl_type": null
       },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
       "decision_changed": false,
       "status_changed": false
     },
@@ -450,6 +477,12 @@
           "citation": "Fine"
         },
         "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
       },
       "decision_changed": false,
       "status_changed": false
@@ -503,6 +536,12 @@
         },
         "pearl_type": null
       },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
+      },
       "decision_changed": false,
       "status_changed": false
     },
@@ -554,6 +593,12 @@
         "metals_type": null,
         "fine_or_fashion": null,
         "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
       },
       "decision_changed": false,
       "status_changed": false
@@ -616,6 +661,12 @@
         },
         "fine_or_fashion": null,
         "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
       },
       "decision_changed": false,
       "status_changed": false
@@ -681,6 +732,12 @@
         },
         "fine_or_fashion": null,
         "pearl_type": null
+      },
+      "extraction_request_version": "ch71-grounded-extraction-v2",
+      "inference_settings": {
+        "reasoning_effort": "model_default",
+        "max_tokens": null,
+        "component_material_policy": null
       },
       "decision_changed": false,
       "status_changed": false

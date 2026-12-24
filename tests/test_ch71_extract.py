@@ -44,6 +44,54 @@ def test_grounding_accepts_verbatim_facts_and_leaves_unstated_fields_null(produc
     assert attributes.material_percentage is None
 
 
+def test_grounding_accepts_exact_json_field_quote_but_not_field_name_as_value(product):
+    attributes = ExtractedAttributes(
+        material=CitedField(value="Pearl", citation='Material": "Pearl'),
+        fine_or_fashion=CitedField(value="Fashion", citation='Fine or Fashion": "Fashion'),
+    )
+    ch71_extract.validate_grounding(attributes, product)
+
+    attributes.material = CitedField(value="Material", citation='Material": "Pearl')
+    with pytest.raises(ValueError, match="value is not present in the cited field"):
+        ch71_extract.validate_grounding(attributes, product)
+
+
+def test_comma_separated_unknown_values_are_not_facts(product):
+    product["product_attributes"]["Metal Type"] = "None,None"
+    attributes = ExtractedAttributes(
+        metals_type=CitedField(value="None,None", citation="None,None")
+    )
+    with pytest.raises(ValueError, match="explicitly stated fact"):
+        ch71_extract.validate_grounding(attributes, product)
+    schema = ch71_extract.response_schema(product, constrained=True, explicit_unknown=True)
+    assert schema["properties"]["metals_type"] == {"type": "null"}
+
+
+def test_component_or_plating_does_not_establish_overall_material(product):
+    product["product_name"] = "Jade ring"
+    product["product_attributes"] = {"Main Stone": "Quartz", "Metal Material": "Silver plating"}
+    attributes = ExtractedAttributes(material=CitedField(value="Quartz", citation="Quartz"))
+    with pytest.raises(ValueError, match="citation is not verbatim"):
+        ch71_extract.validate_grounding(attributes, product)
+    schema = ch71_extract.response_schema(
+        product, constrained=True, explicit_unknown=True, component_guard=True
+    )
+    assert schema["properties"]["material"] == {"type": "null"}
+
+
+def test_title_can_establish_material_without_component_ambiguity(product):
+    product["product_name"] = "Stainless Steel necklace"
+    product["product_attributes"] = {"Metals Type": "Stainless Steel"}
+    attributes = ExtractedAttributes(
+        material=CitedField(value="Stainless Steel", citation="Stainless Steel")
+    )
+    ch71_extract.validate_grounding(attributes, product)
+    schema = ch71_extract.response_schema(
+        product, constrained=True, explicit_unknown=True, component_guard=True
+    )
+    assert schema["properties"]["material"] != {"type": "null"}
+
+
 def test_grounded_percentage_requires_explicit_material_composition(product):
     attributes = ExtractedAttributes(
         material=CitedField(value="cotton", citation="cotton"),
@@ -105,6 +153,81 @@ def test_ollama_request_uses_schema_and_does_not_send_code(monkeypatch, product)
         assert definition["properties"]["citation"] == {"type": "string", "minLength": 1}
         assert definition["properties"]["value"]["type"] != "null"
     assert "7116102500" not in captured["body"]["messages"][1]["content"]
+
+
+def test_streamed_response_reassembles_content_and_ignores_reasoning(monkeypatch, product):
+    request = ch71_extract.build_request(
+        {**product, "task_id": 1}, "test-model", "http://localhost:11434/v1",
+        constrained=True, stream=True,
+    )
+    events = [
+        {"choices": [{"delta": {"reasoning": "untrusted reasoning"}, "finish_reason": None}]},
+        {"choices": [{"delta": {"content": "{"}, "finish_reason": None}]},
+        {"choices": [{"delta": {"content": "}"}, "finish_reason": "stop"}]},
+    ]
+    payload = b"".join(b"data: " + json.dumps(event).encode() + b"\n\n" for event in events)
+
+    class FakeOpener:
+        def open(self, http_request, timeout):
+            assert json.loads(http_request.data)["stream"] is True
+            return io.BytesIO(payload + b"data: [DONE]\n\n")
+
+    monkeypatch.setattr(ch71_extract, "build_opener", lambda *handlers: FakeOpener())
+    assert ch71_extract.ollama_provider(request) == ExtractedAttributes()
+
+
+def test_incomplete_stream_is_rejected():
+    response = io.BytesIO(b'data: {"choices":[{"delta":{"content":"{}"}}]}\n\n')
+    with pytest.raises(ValueError, match="did not finish normally"):
+        ch71_extract.read_stream(response, "1")
+
+
+def test_bounded_request_disables_thinking_and_limits_tokens(monkeypatch, product):
+    request = ch71_extract.build_request(
+        {**product, "task_id": 1}, "test-model", "http://localhost:11434/v1",
+        constrained=True, stream=True, bounded=True,
+    )
+    events = [
+        {"choices": [{"delta": {"content": "{}"}, "finish_reason": "stop"}]},
+    ]
+    payload = b"".join(b"data: " + json.dumps(event).encode() + b"\n\n" for event in events)
+
+    class FakeOpener:
+        def open(self, http_request, timeout):
+            body = json.loads(http_request.data)
+            assert body["reasoning_effort"] == "none"
+            assert body["max_tokens"] == 1024
+            return io.BytesIO(payload + b"data: [DONE]\n\n")
+
+    monkeypatch.setattr(ch71_extract, "build_opener", lambda *handlers: FakeOpener())
+    assert ch71_extract.ollama_provider(request) == ExtractedAttributes()
+    assert request["version"] == "ch71-grounded-extraction-v4"
+
+
+def test_frozen_sampling_parameters_are_sent(monkeypatch, product):
+    request = ch71_extract.build_request(
+        {**product, "task_id": 1}, "test-model", "http://localhost:11434/v1",
+        constrained=True, stream=True, bounded=True,
+    )
+    request.update(seed="42", top_p="1.0")
+    event = {"choices": [{"delta": {"content": "{}"}, "finish_reason": "stop"}]}
+
+    class FakeOpener:
+        def open(self, http_request, timeout):
+            body = json.loads(http_request.data)
+            assert body["seed"] == 42
+            assert body["top_p"] == 1.0
+            return io.BytesIO(b"data: " + json.dumps(event).encode() + b"\n\ndata: [DONE]\n\n")
+
+    monkeypatch.setattr(ch71_extract, "build_opener", lambda *handlers: FakeOpener())
+    assert ch71_extract.ollama_provider(request) == ExtractedAttributes()
+
+
+def test_truncated_stream_is_rejected():
+    event = {"choices": [{"delta": {"content": "{}"}, "finish_reason": "length"}]}
+    response = io.BytesIO(b"data: " + json.dumps(event).encode() + b"\n\ndata: [DONE]\n\n")
+    with pytest.raises(ValueError, match="did not finish normally"):
+        ch71_extract.read_stream(response, "1")
 
 
 def test_18_row_record_then_replay_without_provider(tmp_path):
@@ -169,6 +292,35 @@ def test_partial_replay_is_labeled_and_never_calls_provider(tmp_path):
     assert [row["task_id"] for row in result["rows"]] == [1, 233]
     with pytest.raises(ValueError, match="requires replay mode"):
         ch71_extract.extract_calibration(calibration, mode="record", **kwargs)
+
+
+def test_invalid_legacy_unknown_is_rejected_and_explicitly_rerecorded(tmp_path, capsys):
+    calibration = json.loads(ch71_extract.INPUT.read_text(encoding="utf-8"))
+    recorder = Extractor(tmp_path, mode="record", provider=lambda request: ExtractedAttributes())
+    for item in calibration["rows"][:3]:
+        recorder.extract(ch71_extract.build_request(item["row"], "mock", "http://localhost:11434/v1"))
+    row = calibration["rows"][3]["row"]
+    invalid = Extractor(
+        tmp_path, mode="record",
+        provider=lambda request: ExtractedAttributes(
+            metals_type=CitedField(value="None,None", citation="None,None")
+        ),
+    )
+    invalid.extract(ch71_extract.build_request(
+        row, "mock", "http://localhost:11434/v1", constrained=True
+    ))
+    kwargs = {
+        "cache_dir": tmp_path, "model": "mock", "base_url": "http://localhost:11434/v1",
+        "provider": lambda request: ExtractedAttributes(),
+    }
+    with pytest.raises(ValueError, match="explicitly stated fact"):
+        ch71_extract.extract_calibration(calibration, mode="replay", first=4, **kwargs)
+    result = ch71_extract.extract_calibration(
+        calibration, mode="record", resume=True, bounded=True, **kwargs
+    )
+    assert result["rows"][3]["extracted_attributes"]["metals_type"] is None
+    assert result["rows"][3]["extraction_request_version"] == "ch71-grounded-extraction-v6"
+    assert "rejecting cached" in capsys.readouterr().out
 
 
 def test_invalid_response_is_not_cached(tmp_path):

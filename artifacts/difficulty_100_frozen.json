@@ -1,0 +1,2221 @@
+{
+  "identity": {
+    "version": "difficulty-100-frozen-v1",
+    "input_sha256": "0d4f90ad870fc41da83c63f95ed488b11eb45749ec9f8ee5c7e04cec75cd355e",
+    "config_sha256": "daf44f57d962af46ef7d16962532cfa9e2a70b31bdec1874f867d924d1db8a9c",
+    "rules_sha256": "ff02a07c6a3ed18ee15509ad510f32855ebfa675bd56a17775a5252138a89ec4",
+    "prompt_sha256": "f3842e53d50f3c0f2a285f3ae46d1f973a15bc646a610cac12649d484aaecfc9",
+    "implementation_sha256": {
+      "scripts/ch71_frozen.py": "0d24ecc75939929313fe370374a3714c62c8b5729c177717a45fa9ef7e5f5194",
+      "scripts/ch71_extract.py": "b253479978af16c83eac32d8f2196676a9d75f7f1ee86771d9bf7bb822c045fa",
+      "src/hs_verifier/extractor.py": "85637c803e9bb3d45f370a84895a362d6db2becbc08f47598a3b404f7de36994",
+      "src/hs_verifier/schemas.py": "954d044734d0ae65116b7dedad3a284622c04a3d1c208e18fadd8edcbc6e41f4",
+      "src/hs_verifier/verifier.py": "495d87dee03896d428250bc76fef51c074212dfc066acb4288c548bdf1baf2fc",
+      "src/hs_verifier/tree.py": "7ad34e63f279116797e6985f387abfdeb22edaeafc948eb742a75494f970e47e",
+      "scripts/run_difficulty_extraction.py": "1ab209f5c75d3036a91eaeabc65ee271443fcef92376cc07f3f6572af34b0768"
+    },
+    "runtime": {
+      "python": "3.15.3",
+      "pydantic": "2.14.4",
+      "pyyaml": "6.0.5",
+      "platform": "macOS-27.3-arm64-arm-64bit-Mach-O"
+    }
+  },
+  "config": {
+    "version": "ch71-frozen-v1",
+    "model": "qwen3:14b",
+    "model_digest": "bdbd181c33f2ed1b31c972991882db3cf4d192569092138a7d29e973cd9debe8",
+    "ollama_version": "0.40.25",
+    "base_url": "http://localhost:11434/v1",
+    "context_length": 32768,
+    "temperature": 0.0,
+    "seed": 42,
+    "top_p": 1.0,
+    "max_tokens": 1024,
+    "reasoning_effort": "none"
+  },
+  "total": 100,
+  "extraction_successes": 93,
+  "extraction_errors": 7,
+  "verification_scope": "Configured Chapter 71 paths only; other codes are not evaluated.",
+  "rows": [
+    {
+      "task_id": 6,
+      "hs_code": "7117199000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "jewelry sets",
+          "citation": "jewelry sets"
+        },
+        "material": {
+          "value": "316L Stainless steel,Metal",
+          "citation": "316L Stainless steel,Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Stainless Steel",
+          "citation": "Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7117199000",
+          "status": "verified",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "pass",
+              "detail": "material='316l stainless steel,metal'"
+            },
+            {
+              "rule_id": "imitation_jewelry_context_required",
+              "outcome": "pass",
+              "detail": "At least one required: metals_type, fine_or_fashion"
+            },
+            {
+              "rule_id": "imitation_base_metal_required",
+              "outcome": "pass",
+              "detail": "metals_type='stainless steel'"
+            },
+            {
+              "rule_id": "imitation_ambiguous_pearl_origin",
+              "outcome": "pass",
+              "detail": "material='316l stainless steel,metal'"
+            },
+            {
+              "rule_id": "imitation_excludes_natural_pearl",
+              "outcome": "pass",
+              "detail": "material='316l stainless steel,metal'"
+            },
+            {
+              "rule_id": "imitation_excludes_cultured_pearl",
+              "outcome": "pass",
+              "detail": "material='316l stainless steel,metal'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 21,
+      "hs_code": "8507500000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 24,
+      "hs_code": "8504409510",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 32,
+      "hs_code": "8543709860",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 40,
+      "hs_code": "7113115000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Stud Earrings",
+          "citation": "Stud Earrings"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Silver",
+          "citation": "Silver"
+        },
+        "fine_or_fashion": {
+          "value": "Fine",
+          "citation": "Fine"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7113115000",
+          "status": "abstain_missing_facts",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "missing",
+              "detail": "material is unknown"
+            },
+            {
+              "rule_id": "precious_jewelry_metal_required",
+              "outcome": "pass",
+              "detail": "metals_type='silver'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 41,
+      "hs_code": "7113115000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "NECKLACES",
+          "citation": "NECKLACES"
+        },
+        "material": {
+          "value": "100% Real 925 Sterling Silver",
+          "citation": "100% Real 925 Sterling Silver"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Silver",
+          "citation": "Silver"
+        },
+        "fine_or_fashion": {
+          "value": "Fine",
+          "citation": "Fine"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7113115000",
+          "status": "verified",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "pass",
+              "detail": "material='100% real 925 sterling silver'"
+            },
+            {
+              "rule_id": "precious_jewelry_metal_required",
+              "outcome": "pass",
+              "detail": "metals_type='silver'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 46,
+      "hs_code": "8517790000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 53,
+      "hs_code": "7117199000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Brooch",
+          "citation": "Brooch"
+        },
+        "material": {
+          "value": "Alloy",
+          "citation": "Alloy"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7117199000",
+          "status": "abstain_missing_facts",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "pass",
+              "detail": "material='alloy'"
+            },
+            {
+              "rule_id": "imitation_jewelry_context_required",
+              "outcome": "missing",
+              "detail": "At least one required: metals_type, fine_or_fashion"
+            },
+            {
+              "rule_id": "imitation_base_metal_required",
+              "outcome": "missing",
+              "detail": "metals_type is unknown"
+            },
+            {
+              "rule_id": "imitation_ambiguous_pearl_origin",
+              "outcome": "pass",
+              "detail": "material='alloy'"
+            },
+            {
+              "rule_id": "imitation_excludes_natural_pearl",
+              "outcome": "pass",
+              "detail": "material='alloy'"
+            },
+            {
+              "rule_id": "imitation_excludes_cultured_pearl",
+              "outcome": "pass",
+              "detail": "material='alloy'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 73,
+      "hs_code": "6702906500",
+      "extraction_status": "error",
+      "error": {
+        "type": "GroundingError",
+        "message": "product_type: citation is not verbatim in a relevant input field"
+      }
+    },
+    {
+      "task_id": 80,
+      "hs_code": "9017208080",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 89,
+      "hs_code": "8205598000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 91,
+      "hs_code": "8211929060",
+      "extraction_status": "error",
+      "error": {
+        "type": "GroundingError",
+        "message": "product_type: citation is not verbatim in a relevant input field"
+      }
+    },
+    {
+      "task_id": 101,
+      "hs_code": "9114304000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Repair Tools & Kits",
+          "citation": "Repair Tools & Kits"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 103,
+      "hs_code": "3926903500",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "beads"
+        },
+        "material": {
+          "value": "Resin",
+          "citation": "Resin"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 106,
+      "hs_code": "6104432010",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 107,
+      "hs_code": "9031808085",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Car Diagnostic Cables and Connectors",
+          "citation": "Car Diagnostic Cables and Connectors"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 121,
+      "hs_code": "6403919045",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "BOOTS",
+          "citation": "BOOTS"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 124,
+      "hs_code": "6403994080",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 126,
+      "hs_code": "6402999065",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "flats",
+          "citation": "flats"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 129,
+      "hs_code": "9503000090",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Doll Accessories",
+          "citation": "Doll Accessories"
+        },
+        "material": {
+          "value": "Cloth",
+          "citation": "Cloth"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 136,
+      "hs_code": "7415338010",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 147,
+      "hs_code": "6704200000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 149,
+      "hs_code": "6702903500",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Artificial Flowers",
+          "citation": "Artificial Flowers"
+        },
+        "material": {
+          "value": "POLYESTER",
+          "citation": "POLYESTER"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 154,
+      "hs_code": "9504400000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Party Favors",
+          "citation": "Party Favors"
+        },
+        "material": {
+          "value": "Paperboard",
+          "citation": "Paperboard"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 155,
+      "hs_code": "7018102000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Figurines & Miniatures",
+          "citation": "Figurines & Miniatures"
+        },
+        "material": {
+          "value": "Glass",
+          "citation": "Glass"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 157,
+      "hs_code": "3926400090",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "PENDANTS",
+          "citation": "PENDANTS"
+        },
+        "material": {
+          "value": "Resin",
+          "citation": "Resin"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 159,
+      "hs_code": "6211430560",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "sets",
+          "citation": "sets"
+        },
+        "material": {
+          "value": "POLYESTER",
+          "citation": "POLYESTER"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 165,
+      "hs_code": "9503000090",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 168,
+      "hs_code": "9503000090",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 186,
+      "hs_code": "6307909891",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "BRACELETS",
+          "citation": "BRACELETS"
+        },
+        "material": {
+          "value": "Metal",
+          "citation": "Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Zinc Alloy",
+          "citation": "Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 190,
+      "hs_code": "4202299000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 195,
+      "hs_code": "9603908050",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 208,
+      "hs_code": "9025198085",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 214,
+      "hs_code": "6704200000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 218,
+      "hs_code": "6702906500",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Artificial Flowers",
+          "citation": "Artificial Flowers"
+        },
+        "material": {
+          "value": "Silk",
+          "citation": "Silk"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 219,
+      "hs_code": "6702102000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Artificial Flowers",
+          "citation": "Artificial Flowers"
+        },
+        "material": {
+          "value": "Plastic",
+          "citation": "Plastic"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 225,
+      "hs_code": "9403608093",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 229,
+      "hs_code": "7326908688",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Key chains,Keychain",
+          "citation": "Key chains,Keychain"
+        },
+        "material": {
+          "value": "100%Stainless Steel,Metal",
+          "citation": "100%Stainless Steel,Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Stainless Steel",
+          "citation": "Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 230,
+      "hs_code": "6505009089",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Baseball caps",
+          "citation": "Baseball caps"
+        },
+        "material": {
+          "value": "corduroy",
+          "citation": "corduroy"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 234,
+      "hs_code": "7116200500",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Rings",
+          "citation": "Rings"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fine",
+          "citation": "Fine"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7116200500",
+          "status": "abstain_missing_facts",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "missing",
+              "detail": "material is unknown"
+            },
+            {
+              "rule_id": "pearl_or_stone_jewelry_context_required",
+              "outcome": "pass",
+              "detail": "At least one required: metals_type, fine_or_fashion"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 236,
+      "hs_code": "7103991000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "beads"
+        },
+        "material": {
+          "value": "Red Rhodonite",
+          "citation": "Red Rhodonite"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7103991000",
+          "status": "verified",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "pass",
+              "detail": "material='red rhodonite'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 243,
+      "hs_code": "7113112000",
+      "extraction_status": "error",
+      "error": {
+        "type": "GroundingError",
+        "message": "material_percentage: citation must state the material percentage"
+      }
+    },
+    {
+      "task_id": 251,
+      "hs_code": "7117902000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "BRACELETS",
+          "citation": "BRACELETS"
+        },
+        "material": {
+          "value": "Tagua Nut",
+          "citation": "Tagua Nut"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7117902000",
+          "status": "verified",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "pass",
+              "detail": "material='tagua nut'"
+            },
+            {
+              "rule_id": "imitation_jewelry_context_required",
+              "outcome": "pass",
+              "detail": "At least one required: metals_type, fine_or_fashion"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 252,
+      "hs_code": "7117199000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Body Jewelry",
+          "citation": "Body Jewelry"
+        },
+        "material": {
+          "value": "Metal",
+          "citation": "Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Stainless Steel",
+          "citation": "Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7117199000",
+          "status": "verified",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "pass",
+              "detail": "material='metal'"
+            },
+            {
+              "rule_id": "imitation_jewelry_context_required",
+              "outcome": "pass",
+              "detail": "At least one required: metals_type, fine_or_fashion"
+            },
+            {
+              "rule_id": "imitation_base_metal_required",
+              "outcome": "pass",
+              "detail": "metals_type='stainless steel'"
+            },
+            {
+              "rule_id": "imitation_ambiguous_pearl_origin",
+              "outcome": "pass",
+              "detail": "material='metal'"
+            },
+            {
+              "rule_id": "imitation_excludes_natural_pearl",
+              "outcome": "pass",
+              "detail": "material='metal'"
+            },
+            {
+              "rule_id": "imitation_excludes_cultured_pearl",
+              "outcome": "pass",
+              "detail": "material='metal'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 256,
+      "hs_code": "7117907500",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Body Jewelry",
+          "citation": "Body Jewelry"
+        },
+        "material": {
+          "value": "Acrylic",
+          "citation": "Acrylic"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Stainless Steel",
+          "citation": "Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7117907500",
+          "status": "verified",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "pass",
+              "detail": "material='acrylic'"
+            },
+            {
+              "rule_id": "imitation_jewelry_context_required",
+              "outcome": "pass",
+              "detail": "At least one required: metals_type, fine_or_fashion"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 263,
+      "hs_code": "7113115000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "beads",
+          "citation": "beads"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Silver",
+          "citation": "Silver"
+        },
+        "fine_or_fashion": {
+          "value": "Fine",
+          "citation": "Fine"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7113115000",
+          "status": "abstain_missing_facts",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "missing",
+              "detail": "material is unknown"
+            },
+            {
+              "rule_id": "precious_jewelry_metal_required",
+              "outcome": "pass",
+              "detail": "metals_type='silver'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 270,
+      "hs_code": "7117199000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "BRACELETS",
+          "citation": "BRACELETS"
+        },
+        "material": {
+          "value": "Metal",
+          "citation": "Metal"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Stainless Steel",
+          "citation": "Stainless Steel"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "evaluated",
+        "decision": {
+          "code": "7117199000",
+          "status": "verified",
+          "trace": [
+            {
+              "rule_id": "hierarchy",
+              "outcome": "pass",
+              "detail": "Valid 10-digit path"
+            },
+            {
+              "rule_id": "chapter_71_material_required",
+              "outcome": "pass",
+              "detail": "material='metal'"
+            },
+            {
+              "rule_id": "imitation_jewelry_context_required",
+              "outcome": "pass",
+              "detail": "At least one required: metals_type, fine_or_fashion"
+            },
+            {
+              "rule_id": "imitation_base_metal_required",
+              "outcome": "pass",
+              "detail": "metals_type='stainless steel'"
+            },
+            {
+              "rule_id": "imitation_ambiguous_pearl_origin",
+              "outcome": "pass",
+              "detail": "material='metal'"
+            },
+            {
+              "rule_id": "imitation_excludes_natural_pearl",
+              "outcome": "pass",
+              "detail": "material='metal'"
+            },
+            {
+              "rule_id": "imitation_excludes_cultured_pearl",
+              "outcome": "pass",
+              "detail": "material='metal'"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "task_id": 275,
+      "hs_code": "8527214080",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 295,
+      "hs_code": "8537109160",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Washing Machine Parts",
+          "citation": "Washing Machine Parts"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 312,
+      "hs_code": "6704110000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Accessories",
+          "citation": "Accessories"
+        },
+        "material": {
+          "value": "Synthetic",
+          "citation": "Synthetic"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 321,
+      "hs_code": "6704200000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 331,
+      "hs_code": "3926909989",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Simulated Breast",
+          "citation": "Simulated Breast"
+        },
+        "material": {
+          "value": "TPR",
+          "citation": "TPR"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 334,
+      "hs_code": "3926100000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Storage Boxes & Bins",
+          "citation": "Storage Boxes & Bins"
+        },
+        "material": {
+          "value": "Plastic",
+          "citation": "Plastic"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 337,
+      "hs_code": "3924104000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 344,
+      "hs_code": "3917320010",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "ear care",
+          "citation": "ear care"
+        },
+        "material": {
+          "value": "PVC",
+          "citation": "PVC"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 346,
+      "hs_code": "3919102055",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Stationery Sticker",
+          "citation": "Stationery Sticker"
+        },
+        "material": {
+          "value": "Plastic",
+          "citation": "Plastic"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 347,
+      "hs_code": "3926209050",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "tops",
+          "citation": "tops"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 351,
+      "hs_code": "3926201020",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Disposable Aprons & Sleeve Covers",
+          "citation": "Disposable Aprons & Sleeve Covers"
+        },
+        "material": {
+          "value": "PVC",
+          "citation": "PVC"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 357,
+      "hs_code": "3926400090",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 358,
+      "hs_code": "9504904000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 365,
+      "hs_code": "9507100040",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 376,
+      "hs_code": "9505906000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 384,
+      "hs_code": "9503000090",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 388,
+      "hs_code": "6403996090",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 405,
+      "hs_code": "6404199060",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "BOOTS",
+          "citation": "BOOTS"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 407,
+      "hs_code": "6406901510",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 413,
+      "hs_code": "6402994980",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Casual Shoes",
+          "citation": "Casual Shoes"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 420,
+      "hs_code": "6207911000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "ROBES",
+          "citation": "ROBES"
+        },
+        "material": {
+          "value": "Cotton",
+          "citation": "Cotton"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 421,
+      "hs_code": "6212200020",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Braces & Supports",
+          "citation": "Braces & Supports"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 428,
+      "hs_code": "6203322040",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 433,
+      "hs_code": "6209303040",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "rompers",
+          "citation": "rompers"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 436,
+      "hs_code": "6211329075",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 438,
+      "hs_code": "9026106000",
+      "extraction_status": "error",
+      "error": {
+        "type": "GroundingError",
+        "message": "product_type: citation is not verbatim in a relevant input field"
+      }
+    },
+    {
+      "task_id": 441,
+      "hs_code": "9015304000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 451,
+      "hs_code": "9002208000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Car DVR",
+          "citation": "Car DVR"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 456,
+      "hs_code": "8211930035",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 458,
+      "hs_code": "8205595560",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 459,
+      "hs_code": "8205700060",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 466,
+      "hs_code": "8205517500",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Meat & Poultry Tools",
+          "citation": "Meat & Poultry Tools"
+        },
+        "material": {
+          "value": "Plastic",
+          "citation": "Plastic"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 467,
+      "hs_code": "8211959000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 481,
+      "hs_code": "8421990180",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Vacuum Cleaner Parts",
+          "citation": "Vacuum Cleaner Parts"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 493,
+      "hs_code": "9111204000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Watch Cases",
+          "citation": "Watch Cases"
+        },
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 512,
+      "hs_code": "4202228100",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 518,
+      "hs_code": "4201006000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 521,
+      "hs_code": "4203104095",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 535,
+      "hs_code": "4911914040",
+      "extraction_status": "error",
+      "error": {
+        "type": "GroundingError",
+        "message": "product_type: citation is not verbatim in a relevant input field"
+      }
+    },
+    {
+      "task_id": 541,
+      "hs_code": "4901990093",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 550,
+      "hs_code": "6307909891",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 552,
+      "hs_code": "6302600020",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 561,
+      "hs_code": "8306290000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Jewelry Findings & Components(Old, Obsolete)",
+          "citation": "Jewelry Findings & Components(Old, Obsolete)"
+        },
+        "material": {
+          "value": "Metal",
+          "citation": "Metal"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 565,
+      "hs_code": "8301200060",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 567,
+      "hs_code": "8307903000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 576,
+      "hs_code": "9401616011",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 591,
+      "hs_code": "7013999090",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Jewelry Packaging & Display",
+          "citation": "Jewelry Packaging & Display"
+        },
+        "material": {
+          "value": "Glass",
+          "citation": "Glass"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 600,
+      "hs_code": "7412200035",
+      "extraction_status": "error",
+      "error": {
+        "type": "GroundingError",
+        "message": "product_type: citation is not verbatim in a relevant input field"
+      }
+    },
+    {
+      "task_id": 601,
+      "hs_code": "7326908688",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Ejaculation Delay Toy",
+          "citation": "Ejaculation Delay Toy"
+        },
+        "material": {
+          "value": "Stainless Steel",
+          "citation": "Stainless Steel"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 619,
+      "hs_code": "8714998000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Bicycle Seat Cover",
+          "citation": "Bicycle Seat Cover"
+        },
+        "material": {
+          "value": "Silicone",
+          "citation": "Silicone"
+        },
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 624,
+      "hs_code": "7907006000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": {
+          "value": "Key chains",
+          "citation": "Key chains"
+        },
+        "material": {
+          "value": "Plastic",
+          "citation": "Plastic"
+        },
+        "material_percentage": null,
+        "metals_type": {
+          "value": "Zinc Alloy",
+          "citation": "Zinc Alloy"
+        },
+        "fine_or_fashion": {
+          "value": "Fashion",
+          "citation": "Fashion"
+        },
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    },
+    {
+      "task_id": 628,
+      "hs_code": "9615903000",
+      "extraction_status": "error",
+      "error": {
+        "type": "GroundingError",
+        "message": "product_type: citation is not verbatim in a relevant input field"
+      }
+    },
+    {
+      "task_id": 631,
+      "hs_code": "6507000000",
+      "extraction_status": "success",
+      "extracted_attributes": {
+        "product_type": null,
+        "material": null,
+        "material_percentage": null,
+        "metals_type": null,
+        "fine_or_fashion": null,
+        "pearl_type": null
+      },
+      "verification": {
+        "status": "not_configured"
+      }
+    }
+  ]
+}

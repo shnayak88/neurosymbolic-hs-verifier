@@ -46,6 +46,11 @@ class ExtractionProvider(Protocol):
     def __call__(self, request: dict[str, str]) -> ExtractedAttributes: ...
 
 
+def request_cache_key(request: dict[str, str]) -> str:
+    content = json.dumps(request, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
+    return hashlib.sha256(content.encode("utf-8")).hexdigest()
+
+
 class Extractor:
     def __init__(
         self,
@@ -63,8 +68,7 @@ class Extractor:
         self.provider = provider
 
     def extract(self, request: dict[str, str]) -> ExtractedAttributes:
-        content = json.dumps(request, sort_keys=True, ensure_ascii=False, separators=(",", ":"))
-        key = hashlib.sha256(content.encode("utf-8")).hexdigest()
+        key = request_cache_key(request)
         path = self.cache_dir / f"{key}.json"
         if self.mode == "replay":
             if not path.is_file():
